@@ -1,133 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>GTM Intelligence Feed</title><link>https://ichibahn11.github.io/ai-news-rss-feed/</link><description>Daily AI and GTM engineering signals curated for the team</description><atom:link href="https://ichibahn11.github.io/ai-news-rss-feed/feed.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://ichibahn11.github.io/ai-news-rss-feed/favicon.png</url><title>GTM Intelligence Feed</title><link>https://ichibahn11.github.io/ai-news-rss-feed/</link></image><language>en</language><lastBuildDate>Wed, 02 Dec 2026 08:23:09 +0000</lastBuildDate><item><title>GTM Engineering Explained: Systems, Data and When to Build | H2</title><link>https://h2.studio/blog/gtm-engineering</link><description>GTM Engineering Explained: Systems, Data and When to Build | H2
-
-# GTM Engineering Explained: Systems, Data and When to Build
-
-By H2 Team· 29 November 2026· 19 min read
-
-The list is in the CRM. Someone spent two weeks building the table, wiring the enrichment waterfall and scoring every account agai</description><guid isPermaLink="false">https://h2.studio/blog/gtm-engineering</guid><category>GTM Engineering</category><pubDate>Sun, 29 Nov 2026 08:51:51 +0000</pubDate></item><item><title>What Is Vibe Coding? Origin, Tools and Real Risks (2026)</title><link>https://articles.mintflow.dev/articles/what-is-vibe-coding/</link><description>What Is Vibe Coding? Origin, Tools and Real Risks (2026)
-
-# What is vibe coding? Where the term came from, the tools, and when it goes wrong
-
-Andrej Karpathy's name for letting AI write code you never read: how it works, which tools people use, the breaches and deleted databases so far, and where th</description><guid isPermaLink="false">https://articles.mintflow.dev/articles/what-is-vibe-coding/</guid><category>General AI</category><pubDate>Sun, 29 Nov 2026 16:21:33 +0000</pubDate></item><item><title>Connect Your Custom AI Agent to n8n &amp; Make.com Workflows | Zahid Hasan Tonmoy</title><link>https://zahidhasantonmoy.vercel.app/blog/connect-custom-ai-agent-n8n-make-workflow-automation</link><description>Connect Your Custom AI Agent to n8n &amp; Make.com Workflows | Zahid Hasan Tonmoy
-
-# Connecting Your Custom AI Agent to n8n and Make.com to Build Large Multi-App Workflows
-
-Zahid Hasan Tonmoy
-
-November 29, 2026
-
-Audio Overview &amp; Podcast TTS ~1 min quick overview
-
-# Connecting Your Custom AI Agent to n8n</description><guid isPermaLink="false">https://zahidhasantonmoy.vercel.app/blog/connect-custom-ai-agent-n8n-make-workflow-automation</guid><category>Tool Stack</category><pubDate>Sun, 29 Nov 2026 18:35:00 +0000</pubDate></item><item><title>Technical SEO for Google &amp; AI Search (AEO/GEO) in 2026: Schema, llms.txt, Crawlers &amp; Core Web Vitals - SlashGit Docs</title><link>https://www.slashgit.com/docs/ai-search-seo-aeo-geo-technical-guide-2026</link><description>Technical SEO for Google &amp; AI Search (AEO/GEO) in 2026: Schema, llms.txt, Crawlers &amp; Core Web Vitals - SlashGit Docs
-
-# Technical SEO for Google &amp; AI Search (AEO/GEO) in 2026: Schema, llms.txt, Crawlers &amp; Core Web Vitals
-
- Web Development By SlashGit Team ⏱️ 12 min read (2,245 words) 👁️ 30 views La</description><guid isPermaLink="false">https://www.slashgit.com/docs/ai-search-seo-aeo-geo-technical-guide-2026</guid><category>General AI</category><pubDate>Sun, 29 Nov 2026 18:48:05 +0000</pubDate></item><item><title>What Is Vibe Coding for Businesses? | Datastorm</title><link>https://datastorm.fi/en/guides/custom-software-development/what-is-vibe-coding/</link><description>What Is Vibe Coding for Businesses? | Datastorm
-
-# What Is Vibe Coding? A Guide for Businesses
-
-Vibe coding is a way to build software by describing the behaviour you want to an AI tool and trying successive versions. It lets a team test a workflow in its own words. The tool still needs someone to d</description><guid isPermaLink="false">https://datastorm.fi/en/guides/custom-software-development/what-is-vibe-coding/</guid><category>General AI</category><pubDate>Sun, 29 Nov 2026 19:33:23 +0000</pubDate></item><item><title>How Mercor uses Exa | UsedBy.ai</title><link>https://www.usedby.ai/case-studies/mercor-exa</link><description>How Mercor uses Exa | UsedBy.ai
-
-# How Mercor uses Exa
-
-Confirmed Vendor case study · Checked Nov 29, 2026
-
-Reported by Exa 6.3 min
-
-6.3 min Median time from request to sourced candidates
-
-## The use case: how Mercor deploys Exa
-
-Mercor uses Exa Agent to power an AI recruiting agent that finds and v</description><guid isPermaLink="false">https://www.usedby.ai/case-studies/mercor-exa</guid><category>Tool Stack</category><pubDate>Sun, 29 Nov 2026 19:48:57 +0000</pubDate></item><item><title>Exa Websets Review 2026: Pricing, Features and Limits</title><link>https://scored.tools/blog/exa-websets-review-2026/</link><description>Exa Websets Review 2026: Pricing, Features and Limits
-
-review 2026-11-29
-
-# Exa Websets Review 2026: Pricing, Features and Limits
-
-Exa Websets builds verified lists of companies, people and pages from the web. Here's what it costs, what the docs promise, and where the evidence runs thin.
-
-As of Nove</description><guid isPermaLink="false">https://scored.tools/blog/exa-websets-review-2026/</guid><category>Tool Stack</category><pubDate>Sun, 29 Nov 2026 19:50:46 +0000</pubDate></item><item><title>Context Layer and Semantic Layer for AI Agents in 2027</title><link>https://lowob.com/research/enterprise-context-layer-2027/</link><description>Context Layer and Semantic Layer for AI Agents in 2027
-
-# The Enterprise Brain in 2027: Buyers Pay for Context, Not Another Tool
-
-2027 outlook lowob RESEARCH
-
-By Chris Wells From lowob RESEARCH · 29 November 2026 · 13-minute read · Strategy
-
-IN SHORT: AI agents are only as good as what they know abo</description><guid isPermaLink="false">https://lowob.com/research/enterprise-context-layer-2027/</guid><category>GTM Engineering</category><pubDate>Sun, 29 Nov 2026 22:14:36 +0000</pubDate></item><item><title>Revenue Operations Architect — GTM Systems Builder at Levelai (United States) | AI Hiring Board</title><link>https://www.aihiringboard.com/job/lever_547c0e23-c994-418b-b256-3e44333a75b6</link><description>Revenue Operations Architect — GTM Systems Builder at Levelai (United States) | AI Hiring Board
-
-# Revenue Operations Architect — GTM Systems Builder
-
-Level AI
-
-United States
-
-Posted 5 months ago
-
-Verified open on Nov 30, 2026 · posted 142 days ago
-
-## Job Description
-
-Level AI · Remote (US) · Repor</description><guid isPermaLink="false">https://www.aihiringboard.com/job/lever_547c0e23-c994-418b-b256-3e44333a75b6</guid><category>Key Practitioners</category><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item><item><title>Community Manager at Kiln</title><link>https://kiln.bamboohr.com/careers/397</link><description># Community Manager at Kiln
-
-- **Company:** Kiln
-- **Department:** Community Team (Napa)
-- **Published:** 2026-11-30
-
-Kiln (kiln.co) is a private hospitality company headquartered in Lehi, Utah, United States. It focuses on office space, coworking spaces, and flex office spaces. Founded in 2017. It</description><guid isPermaLink="false">https://kiln.bamboohr.com/careers/397</guid><category>Key Practitioners</category><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item><item><title>Which cold email tools have deliverability and AI personalization built in? | CegTec Knowledge</title><link>https://www.cegtec.net/en/knowledge/cold-email-tools-zustellbarkeit-ki-personalisierung/</link><description>Which cold email tools have deliverability and AI personalization built in? | CegTec Knowledge
-
-# Which cold email tools have deliverability and AI personalization built in?
-
-Instantly, lemlist, Smartlead and GTM Goat compared: built-in deliverability features and AI personalization, each with sourc</description><guid isPermaLink="false">https://www.cegtec.net/en/knowledge/cold-email-tools-zustellbarkeit-ki-personalisierung/</guid><category>Tool Stack</category><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item><item><title>AI Coding Agent Framework Updates: Codex, Claude Code and ADK</title><link>https://protaura.com/news/ai-coding-agent-framework-updates-codex-claude-code-and-adk</link><description>AI Coding Agent Framework Updates: Codex, Claude Code and ADK
-
-# AI Coding Agent Framework Updates: Codex, Claude Code and ADK
-
-Release notes from OpenAI, Anthropic and Google document changes to agent workflows, integrations, reliability and evaluation. Several updates affect configuration or migra</description><guid isPermaLink="false">https://protaura.com/news/ai-coding-agent-framework-updates-codex-claude-code-and-adk</guid><category>General AI</category><pubDate>Mon, 30 Nov 2026 00:58:47 +0000</pubDate></item><item><title>Building a Self-Hosted Website Intelligence Platform</title><link>https://mike.co.ke/wordpress/building-a-self-hosted-website-intelligence-platform/</link><description>Building a Self-Hosted Website Intelligence Platform
-
-# Building a Self-Hosted Website Intelligence Platform 
-
- Mike Kipruto · November 30, 2026 
-
- How I designed a first-party website analytics, AI crawler verification, and origin observability platform on WordPress, PHP, and Linux without slowing</description><guid isPermaLink="false">https://mike.co.ke/wordpress/building-a-self-hosted-website-intelligence-platform/</guid><category>General AI</category><pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate></item><item><title>Building a Deep-Enrichment Tool | Ivan Escobar | GTM Engineer</title><link>https://typefully.com/anomadbuilder/building-a-deep-enrichment-tool-vtIrVh4</link><description>Building a Deep-Enrichment Tool | Ivan Escobar | GTM Engineer
-
-# Building a Deep-Enrichment Tool
-
-9 months ago
-
-Clay was failing me - so I build my own deep-enrichment tool. Back in December, when Gemini 3.0 Pro had just launched, I ran into a problem while doing company segmentation at scale I was</description><guid isPermaLink="false">https://typefully.com/anomadbuilder/building-a-deep-enrichment-tool-vtIrVh4</guid><category>Tool Stack</category><pubDate>Mon, 30 Nov 2026 07:11:26 +0000</pubDate></item><item><title>A2A Protocol Explained: How AI Agents Talk to Each Other</title><link>https://informopedia.com/guides/a2a-protocol-explained/</link><description>A2A Protocol Explained: How AI Agents Talk to Each Other
-
-# A2A Protocol Explained: How AI Agents Talk to Each Other
-
- Informopedia Research Desk 2,134 words 11 min read Updated November 30, 2026 
-
-Imagine hiring a research assistant who can only talk to people in your own office. The moment a job n</description><guid isPermaLink="false">https://informopedia.com/guides/a2a-protocol-explained/</guid><category>General AI</category><pubDate>Mon, 30 Nov 2026 08:00:23 +0000</pubDate></item><item><title>Google Cloud &amp; AAIF: Evolution of the Agent2Agent Protocol | Cyber Magazine</title><link>https://cybermagazine.com/news/google-cloud-aaif-evolution-of-the-agent2agent-protocol</link><description>Google Cloud &amp; AAIF: Evolution of the Agent2Agent Protocol | Cyber Magazine
-
-# Google Cloud &amp; AAIF: Evolution of the Agent2Agent Protocol
-
-By Rithula Nisha
-
-November 30, 2026
-
-A2A lets AI agents discover, delegate and collaborate across different frameworks. Credit: Getty Images
-
-Mazin Gilbert of th</description><guid isPermaLink="false">https://cybermagazine.com/news/google-cloud-aaif-evolution-of-the-agent2agent-protocol</guid><category>General AI</category><pubDate>Mon, 30 Nov 2026 08:00:59 +0000</pubDate></item><item><title>Answer engine optimization strategy beyond basic SEO and AEO tactics</title><link>https://blog.hubspot.com/website/answer-engine-optimization-strategy</link><description>Answer engine optimization strategy beyond basic SEO and AEO tactics 
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>GTM Intelligence Feed</title><link>https://ichibahn11.github.io/ai-news-rss-feed/</link><description>Daily AI and GTM engineering signals curated for the team</description><atom:link href="https://ichibahn11.github.io/ai-news-rss-feed/feed.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://ichibahn11.github.io/ai-news-rss-feed/favicon.png</url><title>GTM Intelligence Feed</title><link>https://ichibahn11.github.io/ai-news-rss-feed/</link></image><language>en</language><lastBuildDate>Thu, 03 Dec 2026 13:01:34 +0000</lastBuildDate><item><title>Answer engine optimization strategy beyond basic SEO and AEO tactics</title><link>https://blog.hubspot.com/website/answer-engine-optimization-strategy</link><description>Answer engine optimization strategy beyond basic SEO and AEO tactics 
 
 # Answer engine optimization strategy beyond basic SEO and AEO tactics
 
  Updated: 11/30/26 
 
-For teams not in the trenches of search, it’s hard to know how seriously to take answer engine optimization. Some see generative AI as t</description><guid isPermaLink="false">https://blog.hubspot.com/website/answer-engine-optimization-strategy</guid><category>General AI</category><pubDate>Mon, 30 Nov 2026 13:30:01 +0000</pubDate></item><item><title>AI competitive advantage: building moats beyond efficiency | TURMA</title><link>https://theaifilter.turma.io/articles/ai-competitive-advantage-moats/</link><description>AI competitive advantage: building moats beyond efficiency | TURMA
-
-# Beyond Efficiency: Building Competitive Moats When AI Becomes Table Stakes
-
-When every competitor has the same AI tools, efficiency stops being an edge. Where lasting advantage comes from: proprietary context, embedded workflows a</description><guid isPermaLink="false">https://theaifilter.turma.io/articles/ai-competitive-advantage-moats/</guid><category>GTM Engineering</category><pubDate>Mon, 30 Nov 2026 13:41:51 +0000</pubDate></item><item><title>Best AI Coding Agents for Founders: Claude Code, Cursor, Codex and Lovable (and When to Get Your Code Audited) - Outstep Blog</title><link>https://blog.outstep.co/best-ai-coding-agents-for-founders/</link><description>Best AI Coding Agents for Founders: Claude Code, Cursor, Codex and Lovable (and When to Get Your Code Audited) - Outstep Blog
-
-# Best AI Coding Agents for Founders: Claude Code, Cursor, Codex and Lovable (and When to Get Your Code Audited)
-
-- November 30, 2026 November 30, 2026
-
-AI can now write mos</description><guid isPermaLink="false">https://blog.outstep.co/best-ai-coding-agents-for-founders/</guid><category>Tool Stack</category><pubDate>Mon, 30 Nov 2026 13:55:02 +0000</pubDate></item><item><title>Automate Sales Prospecting With AI Agents: Emails + Prompts</title><link>https://mailshake.com/blog/automate-sales-prospecting/</link><description>Automate Sales Prospecting With AI Agents: Emails + Prompts
+For teams not in the trenches of search, it’s hard to know how seriously to take answer engine optimization. Some see generative AI as t</description><guid isPermaLink="false">https://blog.hubspot.com/website/answer-engine-optimization-strategy</guid><category>General AI</category><pubDate>Mon, 30 Nov 2026 13:30:01 +0000</pubDate></item><item><title>Automate Sales Prospecting With AI Agents: Emails + Prompts</title><link>https://mailshake.com/blog/automate-sales-prospecting/</link><description>Automate Sales Prospecting With AI Agents: Emails + Prompts
 
 # How I Automate Sales Prospecting with Grok Bot and Mailshake
 
@@ -167,71 +45,75 @@ Updated Nov 30, 2026
 
 ### Table of Contents
 
-Outbound only works when the data behind it is complete. A missing email keeps a contact out of your sequence,</description><guid isPermaLink="false">https://gtm-engineering.io/blog/clay-waterfall-enrichment</guid><category>GTM Engineering</category><pubDate>Mon, 30 Nov 2026 16:41:34 +0000</pubDate></item><item><title>Reposting after the thanksgiving day weekend - our GTM.ai sign up is live ...</title><link>https://www.linkedin.com/posts/hschuck_reposting-after-the-thanksgiving-day-weekend-activity-7533212724277772288-IjTO</link><description>Reposting after the thanksgiving day weekend - our GTM.ai sign up is live and you can start building now - and we've expanded access to the EU and Israel as well. Build something REALLY COOL with… | Henry Schuck | 12 comments
+Outbound only works when the data behind it is complete. A missing email keeps a contact out of your sequence,</description><guid isPermaLink="false">https://gtm-engineering.io/blog/clay-waterfall-enrichment</guid><category>GTM Engineering</category><pubDate>Mon, 30 Nov 2026 16:41:34 +0000</pubDate></item><item><title>The Deal Podcast</title><link>https://exa.ai/library/podcast/q6lzk2nb472</link><description># The Deal Podcast
 
-# Henry Schuck’s Post
+- **Publisher:** Joshua Wilson
+- **Hosts:** Joshua Wilson, Jude David, Scott Shea, Jeremy Beyt
+- **Language:** en-US
 
- Henry Schuck 
+[Apple Podcasts](https://podcasts.apple.com/us/podcast/the-deal-podcast/id1839586881) · [Apple Podcasts](https://podcasts.apple.com/podcast/id1839586881) · [Spoti</description><guid isPermaLink="false">https://exa.ai/library/podcast/q6lzk2nb472</guid><category>Key Practitioners</category><pubDate>Mon, 30 Nov 2026 18:46:27 +0000</pubDate></item><item><title>Vibe Coding: How to Make Your Prototype More Professional</title><link>https://www.arvato-systems.com/blog/vibe-coding</link><description>Vibe Coding: How to Make Your Prototype More Professional
 
-Reposting after the thanksgiving d</description><guid isPermaLink="false">https://www.linkedin.com/posts/hschuck_reposting-after-the-thanksgiving-day-weekend-activity-7533212724277772288-IjTO</guid><category>Key Practitioners</category><pubDate>Mon, 30 Nov 2026 16:57:53 +0000</pubDate></item><item><title>GTM Engineer Levels Explained | Ivan Escobar | GTM Engineer</title><link>https://typefully.com/anomadbuilder/gtm-engineer-levels-explained-A0uxuFP</link><description>GTM Engineer Levels Explained | Ivan Escobar | GTM Engineer
+# Vibe Coding: How to Get Your Prototype Ready for Production
 
-# GTM Engineer Levels Explained
+ 01.12.2026 
 
-5 months ago
+The prototype is up and running; the demo was well received, and the department is already asking, “Can’t we roll this out to everyone right away?” With Vibe Coding</description><guid isPermaLink="false">https://www.arvato-systems.com/blog/vibe-coding</guid><category>General AI</category><pubDate>Mon, 30 Nov 2026 23:00:00 +0000</pubDate></item><item><title>BiT Blog powered by Build in Tulsa</title><link>https://www.buildintulsa.com/bitblog</link><description>BiT Blog powered by Build in Tulsa
 
-Most GTM engineers are stuck at level 1. There are 3. Level 1: Workflow Builder You automate one task at a time. Each automation is its own island. Nothing feeds into anything else. Level 2: S</description><guid isPermaLink="false">https://typefully.com/anomadbuilder/gtm-engineer-levels-explained-A0uxuFP</guid><category>Alpha Signals</category><pubDate>Mon, 30 Nov 2026 18:00:32 +0000</pubDate></item><item><title>How to build a cold outbound engine for your startup in Clay</title><link>https://www.clay.com/blog/cold-outbound</link><description>Search
+Dec 1, 2026
 
-Thank you! Your submission has been received!
+## The W.E. Build Founder Panel: What Lasts After Demo Day
 
-Oops! Something went wrong while submitting the form.
+Five W.E. Build alumni from Cohorts 1 through 3 opened Cohort 4 Demo Day by sharing how their companies have grown since their own W.E. Build Demo Day. Every answer came back to the same thin</description><guid isPermaLink="false">https://www.buildintulsa.com/bitblog</guid><category>Key Practitioners</category><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>What Is Vibe Coding? Meaning, Examples and Games · jungleyard</title><link>https://www.jungleyard.com/guides/what-is-vibe-coding</link><description>What Is Vibe Coding? Meaning, Examples and Games · jungleyard
 
-One of the fastest-adopted Clay products, now generally availableClay Workflows is now generally available. A workflow can now find its own records with search, enrich them with waterfalls,</description><guid isPermaLink="false">https://www.clay.com/blog/cold-outbound</guid><category>Key Practitioners</category><pubDate>Mon, 30 Nov 2026 18:57:58 +0000</pubDate></item><item><title>Context Engine for AI Agents: What It Is &amp; How to Choose</title><link>https://www.ampcome.com/post/context-engine-for-ai-agents</link><description>Context Engine for AI Agents: What It Is &amp; How to Choose
+# What is vibe coding? Meaning, examples and games
 
-# Context Engine for AI Agents: What It Is, How It Works, and How to Choose One (2026 Guide)
+By jungleyard · Updated December 1, 2026
 
-Sarfraz Nawaz CEO and Founder of Ampcome
-
-November 30, 2026
-
-## Table of Contents
-
-headings
-
-### Author :
-
-Sarfraz Nawaz
-
-Sarfraz Nawaz is the CEO a</description><guid isPermaLink="false">https://www.ampcome.com/post/context-engine-for-ai-agents</guid><category>Key Practitioners</category><pubDate>Mon, 30 Nov 2026 22:55:21 +0000</pubDate></item><item><title>Introducing Ask MIA: Discover the Context Behind Every Key Meeting Decision</title><link>https://www.audiocodes.com/blog/introducing-ask-mia-discover-the-context-behind-every-key-meeting-decision</link><description>Introducing Ask MIA: Discover the Context Behind Every Key Meeting Decision
-
-# Introducing Ask MIA: Discover the Context Behind Every Key Meeting Decision
-
- December 1, 2026 | By James Heron 
-
-In any organization, every key decision has a story behind it – the conversations that shaped it, the commi</description><guid isPermaLink="false">https://www.audiocodes.com/blog/introducing-ask-mia-discover-the-context-behind-every-key-meeting-decision</guid><category>Alpha Signals</category><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Untitled</title><link>https://www.podbean.com/podcast-detail/episode-list?pid=dir192468</link><description>Episode 861 | AI Can Write Your Copy. Can It Close the Sale? (with Joanna Wiebe) 
-
- Dec 1st, 2026 10:00 AM 
-
- What if the problem isn't your copy, but your offer? In this episode, Rob Walling sits down with Joanna Wiebe, author of The Copyselling System, to talk about how founders can stop guessing</description><guid isPermaLink="false">https://www.podbean.com/podcast-detail/episode-list?pid=dir192468</guid><category>Key Practitioners</category><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Octave Announces Acquisition Of Cerebre</title><link>https://coinsinsight.com/1111949409/Octave-Announces-Acquisition-Of-Cerebre</link><description>Octave Announces Acquisition Of Cerebre
-
-Tue, Dec 1, 2026 10:37(GMT)
-
-# Octave Announces Acquisition Of Cerebre
-
-(coinsinsight- GlobeNewsWire - Nasdaq) Octave's engineering record + Cerebre's live plant state: laying the context foundation for industrial AI
-
-HUNTSVILLE, Ala., Nov. 11, 2026 (GLOBE NE</description><guid isPermaLink="false">https://coinsinsight.com/1111949409/Octave-Announces-Acquisition-Of-Cerebre</guid><category>Tool Stack</category><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>How to be heard within the AI search conversation  |  Google Search Central Blog  |  Google for Developers</title><link>https://developers.google.com/search/blog/2026/12/the-ai-search-conversation</link><description>How to be heard within the AI search conversation | Google Search Central Blog | Google for Developers
+Vibe coding is building software by describing what you want to an AI in plain language, running what it writes, and asking for changes until i</description><guid isPermaLink="false">https://www.jungleyard.com/guides/what-is-vibe-coding</guid><category>General AI</category><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>How to be heard within the AI search conversation  |  Google Search Central Blog  |  Google for Developers</title><link>https://developers.google.com/search/blog/2026/12/the-ai-search-conversation</link><description>How to be heard within the AI search conversation | Google Search Central Blog | Google for Developers
 
  How to be heard within the AI search conversation
 
 Tuesday, December 1, 2026
 
- As the way people are searching changes, we know website owners, businesses, creators and others are wondering what</description><guid isPermaLink="false">https://developers.google.com/search/blog/2026/12/the-ai-search-conversation</guid><category>General AI</category><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>What is GTM engineering? The person in the S.W.A.T. truck | Pearl blog</title><link>https://heypearl.ai/blog/what-is-gtm-engineering-the-person-in-swat-truck</link><description>What is GTM engineering? The person in the S.W.A.T. truck | Pearl blog
+ As the way people are searching changes, we know website owners, businesses, creators and others are wondering what</description><guid isPermaLink="false">https://developers.google.com/search/blog/2026/12/the-ai-search-conversation</guid><category>General AI</category><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>ANG⁺ #11 · Agents Must Use MCP, +5 More · ainewground</title><link>https://ainewground.com/en/news/2026-12-01-ang-brief-11/</link><description>ANG⁺ #11 · Agents Must Use MCP, +5 More · ainewground
+
+ANG⁺ Briefing 2026-12-01 Checked by Daniel Lim
+
+# ANG⁺ #11 · Agents Must Use MCP, +5 More
+
+From February 1, 2027, Google will let AI agents into Workspace only through its MCP servers and CLI. Plus Anthropic's API move to Rust, Mythos 5.2 in Gov</description><guid isPermaLink="false">https://ainewground.com/en/news/2026-12-01-ang-brief-11/</guid><category>General AI</category><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>What is GTM engineering? The person in the S.W.A.T. truck | Pearl blog</title><link>https://heypearl.ai/blog/what-is-gtm-engineering-the-person-in-swat-truck</link><description>What is GTM engineering? The person in the S.W.A.T. truck | Pearl blog
 
 Insights December 1, 2026 8 min read
 
 # The person in the S.W.A.T. truck: what GTM engineering is in a sales org
 
-The people in the S.W.A.T. truck never go through the door, but they see the whole building and tell each officer</description><guid isPermaLink="false">https://heypearl.ai/blog/what-is-gtm-engineering-the-person-in-swat-truck</guid><category>GTM Engineering</category><pubDate>Tue, 01 Dec 2026 01:19:15 +0000</pubDate></item><item><title>Instantly vs Smartlead vs lemlist (2026): Pricing and Limits</title><link>https://ranjeetvimal.com/instantly-vs-smartlead-vs-lemlist/</link><description>Instantly vs Smartlead vs lemlist (2026): Pricing and Limits
+The people in the S.W.A.T. truck never go through the door, but they see the whole building and tell each officer</description><guid isPermaLink="false">https://heypearl.ai/blog/what-is-gtm-engineering-the-person-in-swat-truck</guid><category>GTM Engineering</category><pubDate>Tue, 01 Dec 2026 01:19:15 +0000</pubDate></item><item><title>How to crawl a documentation website for RAG | Spidra Blog</title><link>https://spidra.io/blog/crawl-documentation-website-for-rag</link><description>How to crawl a documentation website for RAG | Spidra Blog
+
+Tutorials December 1, 2026 · 32 min read
+
+# How to crawl a documentation website for RAG
+
+Turn a public documentation site into RAG-ready Markdown: map the pages, fetch them, clean the text, chunk it safely and test retrieval.
+
+To crawl a d</description><guid isPermaLink="false">https://spidra.io/blog/crawl-documentation-website-for-rag</guid><category>General AI</category><pubDate>Tue, 01 Dec 2026 02:26:27 +0000</pubDate></item><item><title>Revenue Architect at Profound (New York, New York) – Applyre</title><link>https://dashboard.applyre.com/jobs/revenue-architect-profound-vigc01</link><description>Revenue Architect at Profound (New York, New York) – Applyre
+
+# Revenue Architect
+
+Location
+
+New York, New York, United States
+
+Work type
+
+On-site · Full-time
+
+Posted
+
+ December 2, 2026 (3 hours ago) 
+
+## About the role
+
+Profound is the fastest-growing AI marketing platform, used by 20% of the Fortu</description><guid isPermaLink="false">https://dashboard.applyre.com/jobs/revenue-architect-profound-vigc01</guid><category>Key Practitioners</category><pubDate>Tue, 01 Dec 2026 03:20:11 +0000</pubDate></item><item><title>Instantly vs Smartlead vs lemlist (2026): Pricing and Limits</title><link>https://ranjeetvimal.com/instantly-vs-smartlead-vs-lemlist/</link><description>Instantly vs Smartlead vs lemlist (2026): Pricing and Limits
 
 # Instantly vs Smartlead vs lemlist: Cold Email Tools Compared
 
@@ -246,7 +128,13 @@ Short answer: Smartlead has the cheapest entry plan ($39 a month, or $32 billed 
 
 #### Table of Contents 
 
-Companies that contacted inbound leads within an hour were nearly seven times as likely to qualify t</description><guid isPermaLink="false">https://verse.ai/blog/how-ai-lead-nurturing-drives-higher-response</guid><category>GTM Engineering</category><pubDate>Tue, 01 Dec 2026 06:00:26 +0000</pubDate></item><item><title>Signal Versus Noise in the Boardroom | Directors &amp; Boards</title><link>https://www.directorsandboards.com/articles/signal-versus-noise-in-the-boardroom/</link><description>Signal Versus Noise in the Boardroom | Directors &amp; Boards
+Companies that contacted inbound leads within an hour were nearly seven times as likely to qualify t</description><guid isPermaLink="false">https://verse.ai/blog/how-ai-lead-nurturing-drives-higher-response</guid><category>GTM Engineering</category><pubDate>Tue, 01 Dec 2026 06:00:26 +0000</pubDate></item><item><title>AI Automation Tools: n8n vs Make for Connecting AI Models with Business Apps | Code Carbon</title><link>https://codecarbon.com/ai-automation-tools-n8n-vs-make-for-connecting-ai-models-with-business-apps/</link><description>AI Automation Tools: n8n vs Make for Connecting AI Models with Business Apps | Code Carbon
+
+ on December 1, 2026 December 1, 2026 Articles 
+
+# AI Automation Tools: n8n vs Make for Connecting AI Models with Business Apps
+
+n8n is usually the better pick for technical teams that need control, while Mak</description><guid isPermaLink="false">https://codecarbon.com/ai-automation-tools-n8n-vs-make-for-connecting-ai-models-with-business-apps/</guid><category>Tool Stack</category><pubDate>Tue, 01 Dec 2026 09:19:16 +0000</pubDate></item><item><title>Signal Versus Noise in the Boardroom | Directors &amp; Boards</title><link>https://www.directorsandboards.com/articles/signal-versus-noise-in-the-boardroom/</link><description>Signal Versus Noise in the Boardroom | Directors &amp; Boards
 
 # Signal Versus Noise in the Boardroom
 
@@ -258,21 +146,14 @@ When hot topics dominate, the right metrics and questions keep boards discipline
 
 Image: Adobe Stock/MLR Media
 
-Christine Battist has spent much of her</description><guid isPermaLink="false">https://www.directorsandboards.com/articles/signal-versus-noise-in-the-boardroom/</guid><category>Alpha Signals</category><pubDate>Tue, 01 Dec 2026 13:21:07 +0000</pubDate></item><item><title>Mapping the Agentic AI Protocol Stack: A Land Grab in Progress | Authrty</title><link>https://authrty.ai/blog/mapping-the-agentic-ai-protocol-stack-a-land-grab-in-progress/</link><description>Mapping the Agentic AI Protocol Stack: A Land Grab in Progress | Authrty
+Christine Battist has spent much of her</description><guid isPermaLink="false">https://www.directorsandboards.com/articles/signal-versus-noise-in-the-boardroom/</guid><category>Alpha Signals</category><pubDate>Tue, 01 Dec 2026 13:21:07 +0000</pubDate></item><item><title>The Web Is Splitting Into Human and Agent Indexes | Exa</title><link>https://exa.ai/library/podcast/1l2n9twhx50/episode/vfr9p4lv16l</link><description># The Web Is Splitting Into Human and Agent Indexes | Exa
 
-- December 1st, 2026 
-
-# Mapping the Agentic AI Protocol Stack: A Land Grab in Progress
-
- 
-
-Since mid-2025, agentic AI has gone from “give the model a function to call” to a genuine protocol race: more than twenty specificatio</description><guid isPermaLink="false">https://authrty.ai/blog/mapping-the-agentic-ai-protocol-stack-a-land-grab-in-progress/</guid><category>General AI</category><pubDate>Tue, 01 Dec 2026 14:45:37 +0000</pubDate></item><item><title>From Blender to the Browser: Building Clay’s GTM Engineer Page</title><link>https://www.clay.com/blog/behind-the-scenes-brand-team-gtme-page</link><description>Search
-
-Thank you! Your submission has been received!
-
-Oops! Something went wrong while submitting the form.
-
-One of the fastest-adopted Clay products, now generally availableClay Workflows is now generally available. A workflow can now find its own records with search, enrich them with waterfalls,</description><guid isPermaLink="false">https://www.clay.com/blog/behind-the-scenes-brand-team-gtme-page</guid><category>Key Practitioners</category><pubDate>Tue, 01 Dec 2026 16:00:01 +0000</pubDate></item><item><title>Best Vibe Coding Tools (2026): App Builders vs AI Coding Agents</title><link>https://maslonlabs.com/blog/best-vibe-coding-tools/</link><description>Best Vibe Coding Tools (2026): App Builders vs AI Coding Agents
+- **Podcast:** [MTS](https://exa.ai/library/podcast/1l2n9twhx50)
+- **Published:** 2026-12-01T15:00:00+00:00
+- **Duration:** 21:37.006
+- **Language:** en
+- **Hosts:** [Sophia Dew](https://exa.ai/library/person/h6w62lkf5vj)
+- **Guests:** [Marc</description><guid isPermaLink="false">https://exa.ai/library/podcast/1l2n9twhx50/episode/vfr9p4lv16l</guid><category>Tool Stack</category><pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate></item><item><title>Best Vibe Coding Tools (2026): App Builders vs AI Coding Agents</title><link>https://maslonlabs.com/blog/best-vibe-coding-tools/</link><description>Best Vibe Coding Tools (2026): App Builders vs AI Coding Agents
 
 # Best Vibe Coding Tools in 2026: App Builders vs AI Coding Agents
 
@@ -280,7 +161,13 @@ One of the fastest-adopted Clay products, now generally availableClay Workflows 
 - December 1, 2026
 - AI, Websites
 
-“Vibe coding” means describing what you want in plain language and letting AI write the code. The tools fall into t</description><guid isPermaLink="false">https://maslonlabs.com/blog/best-vibe-coding-tools/</guid><category>Tool Stack</category><pubDate>Tue, 01 Dec 2026 16:38:24 +0000</pubDate></item><item><title>How to Build an AI-Powered GTM System | Myosin.xyz — Myosin.xyz</title><link>https://myosin.xyz/thinking/ai-gtm-system</link><description>How to Build an AI-Powered GTM System | Myosin.xyz — Myosin.xyz
+“Vibe coding” means describing what you want in plain language and letting AI write the code. The tools fall into t</description><guid isPermaLink="false">https://maslonlabs.com/blog/best-vibe-coding-tools/</guid><category>Tool Stack</category><pubDate>Tue, 01 Dec 2026 16:38:24 +0000</pubDate></item><item><title>An AI Tool User’s Guide for Boards and GCs | Foley &amp; Lardner</title><link>https://www.foley.com/insights/publications/2026/12/an-ai-tool-users-guide-for-boards-and-gcs/</link><description>An AI Tool User’s Guide for Boards and GCs | Foley &amp; Lardner
+
+# An AI Tool User’s Guide for Boards and GCs 
+
+ December 1, 2026 
+
+In The Hitchhiker’s Guide to the Galaxy, Arthur Dent asks the Nutri-Matic Drinks Synthesizer for tea and gets a liquid “almost, but not quite, entirely unlike tea.” When h</description><guid isPermaLink="false">https://www.foley.com/insights/publications/2026/12/an-ai-tool-users-guide-for-boards-and-gcs/</guid><category>Alpha Signals</category><pubDate>Tue, 01 Dec 2026 17:32:13 +0000</pubDate></item><item><title>How to Build an AI-Powered GTM System | Myosin.xyz — Myosin.xyz</title><link>https://myosin.xyz/thinking/ai-gtm-system</link><description>How to Build an AI-Powered GTM System | Myosin.xyz — Myosin.xyz
 
 # How to Build an AI-Powered GTM System
 
@@ -306,40 +193,147 @@ Alex Lindahl | GTM Engineering
 
 Dec 01, 2026
 
-Hey, I’m Alex - one of the 1st GTM Engineers at Clay. Over the last 2.5 year</description><guid isPermaLink="false">https://newsletter.gtmengineering.ai/p/the-rise-of-systems-thinking-a-test</guid><category>GTM Engineering</category><pubDate>Tue, 01 Dec 2026 20:45:26 +0000</pubDate></item><item><title>One of the fastest-adopted Clay products, now generally available</title><link>https://www.clay.com/blog/workflows-generally-available</link><description>Search
+Hey, I’m Alex - one of the 1st GTM Engineers at Clay. Over the last 2.5 year</description><guid isPermaLink="false">https://newsletter.gtmengineering.ai/p/the-rise-of-systems-thinking-a-test</guid><category>GTM Engineering</category><pubDate>Tue, 01 Dec 2026 20:45:26 +0000</pubDate></item><item><title>How Mintlify makes docs readable by AI agents</title><link>https://www.mintlify.com/library/mintlify-agent-ready-docs</link><description>How Mintlify makes docs readable by AI agents
 
-Thank you! Your submission has been received!
+# How does Mintlify make docs readable by AI agents?
 
-Oops! Something went wrong while submitting the form.
+Published December 1, 2026
 
-One of the fastest-adopted Clay products, now generally availableClay Workflows is now generally available. A workflow can now find its own records with search, enrich them with waterfalls,</description><guid isPermaLink="false">https://www.clay.com/blog/workflows-generally-available</guid><category>GTM Engineering</category><pubDate>Tue, 01 Dec 2026 21:34:38 +0000</pubDate></item><item><title>Signal-Based Selling vs Intent Data: What's the Difference?</title><link>https://www.pubrio.com/blog/signal-based-selling-vs-intent-data/</link><description>Signal-Based Selling vs Intent Data: What's the Difference?
+Harkirat Chahal
 
-# Signal-Based Selling vs Intent Data — What’s the Difference?
+Harkirat Chahal
 
-Intent data tells you someone is researching your category. Expansion signals tell you something real has changed at their company. These are not the same thing — and confusin</description><guid isPermaLink="false">https://www.pubrio.com/blog/signal-based-selling-vs-intent-data/</guid><category>Alpha Signals</category><pubDate>Wed, 02 Dec 2026 01:00:45 +0000</pubDate></item><item><title>Stop Diffing Raw HTML: Open-Source Python, Make.com &amp; n8n Templates for 6 "Delta-Only" AI Data Agents - DEV Community</title><link>https://dev.to/flymilkbear/stop-diffing-raw-html-open-source-python-makecom-n8n-templates-for-6-delta-only-ai-data-bop</link><description>Stop Diffing Raw HTML: Open-Source Python, Make.com &amp; n8n Templates for 6 "Delta-Only" AI Data Agents - DEV Community
+SUMMARY
 
-FlyMilkBear
+Mintlify makes docs readable by AI agents by hosting five things on your site: llms.txt, llms-full.txt, a Markdown version of ev</description><guid isPermaLink="false">https://www.mintlify.com/library/mintlify-agent-ready-docs</guid><category>General AI</category><pubDate>Tue, 01 Dec 2026 23:56:52 +0000</pubDate></item><item><title>Head of Data Platform &amp; AI at Octave — Skip The Boards</title><link>https://skiptheboards.com/jobs/2d45f79de0bf-head-of-data-platform-ai-octave</link><description>Head of Data Platform &amp; AI at Octave — Skip The Boards
 
- Posted on Dec 2 
+# Head of Data Platform &amp; AI
 
-# Stop Diffing Raw HTML: Open-Source Python, Make.com &amp; n8n Templates for 6 "Delta-Only" AI Data Agents 
+Octave · Virtual (Remote)
 
-Most web scraping pipelines waste 80% of th</description><guid isPermaLink="false">https://dev.to/flymilkbear/stop-diffing-raw-html-open-source-python-makecom-n8n-templates-for-6-delta-only-ai-data-bop</guid><category>Tool Stack</category><pubDate>Wed, 02 Dec 2026 04:51:08 +0000</pubDate></item><item><title>OCTAVE INTELLIGENCE | Octave Announces Second Quarter 2026 Financial Results</title><link>https://www.stockopedia.com/share-prices/octave-intelligence-NSQ:OCTV/news/octave-announces-second-quarter-2026-financial-results-019ff5a1-ee28-727f-9357-2a38276e2d3c/</link><description>OCTAVE INTELLIGENCE | Octave Announces Second Quarter 2026 Financial Results
+Greenhouse Technology~$239k–$272k✓ Confirmed 7 hours ago
 
-# OCTV — Octave Intelligence News Story
+8+ YOE and where they get in the way. Education &amp; Experience: 8+ years of experience building and leading data platform, data eng</description><guid isPermaLink="false">https://skiptheboards.com/jobs/2d45f79de0bf-head-of-data-platform-ai-octave</guid><category>Key Practitioners</category><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item><item><title>GTM Engineer | workpivot.online</title><link>https://workpivot.online/remote-jobs/gtm-engineer-74</link><description>GTM Engineer | workpivot.online
 
-$22.11 0.00 0.00%
+Posted Dec 2, 2026
 
-Technology Speculative Large Cap Neutral
+# GTM Engineer
 
-- Market Cap
+We're looking for a GTM Engineer to build the automated systems that power outbound and pipeline generation for a fast-moving GTM content studio working with B2B companies. You will design and build outbound automation, data enrich</description><guid isPermaLink="false">https://workpivot.online/remote-jobs/gtm-engineer-74</guid><category>Tool Stack</category><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item><item><title>GTM Engineer | remoteglide.online</title><link>https://remoteglide.online/remote-jobs/gtm-engineer-115</link><description>GTM Engineer | remoteglide.online
 
-$5.94bn
-- Enterprise Value
+Posted Dec 2, 2026
 
-$6.16bn
-- Revenue
+# GTM Engineer
 
-$1.64bn
+Marqeta is looking for a GTM Engineer to build and operate the systems that power our go-to-market motion. This is a hands-on, builder-first role centered on Clay, where you'll architect enrichment, scoring, and signal pipelines,</description><guid isPermaLink="false">https://remoteglide.online/remote-jobs/gtm-engineer-115</guid><category>Tool Stack</category><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Exa Review 2026: API Pricing, Rates and Alternatives</title><link>https://www.revoyant.com/product/exa</link><description>Exa Review 2026: API Pricing, Rates and Alternatives
 
-# Octave Announces Second Quarter 2026 Financial R</description><guid isPermaLink="false">https://www.stockopedia.com/share-prices/octave-intelligence-NSQ:OCTV/news/octave-announces-second-quarter-2026-financial-results-019ff5a1-ee28-727f-9357-2a38276e2d3c/</guid><category>Tool Stack</category><pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate></item></channel></rss>
+# Exa review: pricing, features and fit (2026)
+
+Exa is a web search API for AI agents, billed per request against prepaid credits. Lite search is $4 per 1,000 requests, auto $7, /answer $5, /contents $1 per 1,000 pages, and Agent runs $0.012 to $</description><guid isPermaLink="false">https://www.revoyant.com/product/exa</guid><category>Tool Stack</category><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Context engineering: own your company’s memory | Elium</title><link>https://elium.com/blog/context-engineering-company-memory</link><description>Context engineering: own your company’s memory | Elium
+
+2 December 2026 AI &amp; Knowledge Infrastructure 9 min read
+
+# When an employee leaves, who keeps what they taught your AI?
+
+By Antoine Perdaens
+
+Every company uses the same AI models, so context engineering makes the difference. What you own is y</description><guid isPermaLink="false">https://elium.com/blog/context-engineering-company-memory</guid><category>GTM Engineering</category><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item><item><title>What Is the A2A Protocol? Agent-to-Agent Communication Explained</title><link>https://www.searchable.com/glossary/a2a-protocol</link><description>What Is the A2A Protocol? Agent-to-Agent Communication Explained
+
+# What Is the A2A Protocol? Agent-to-Agent Communication Explained
+
+Connor Lahey
+
+Dec 2, 2026
+
+Table of contents
+
+In this article
+
+Definition
+
+Agent-to-agent (A2A) Agent-to-agent (A2A) communication is when two AI agents work with eac</description><guid isPermaLink="false">https://www.searchable.com/glossary/a2a-protocol</guid><category>General AI</category><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Best Clay Agencies for 2026: 10 Clay Experts Compared | Anfloy</title><link>https://www.anfloy.com/blog/best-clay-agencies</link><description>Best Clay Agencies for 2026: 10 Clay Experts Compared | Anfloy
+
+# 10 Best Clay Agencies for 2026, Compared
+
+Ten Clay agencies for 2026, compared on what each one builds in Clay (enrichment waterfalls, signal outbound, CRM data), the CRM it writes to, who runs it after launch and how it bills, from e</description><guid isPermaLink="false">https://www.anfloy.com/blog/best-clay-agencies</guid><category>Key Practitioners</category><pubDate>Wed, 02 Dec 2026 00:05:07 +0000</pubDate></item><item><title>The Company Brain Is Becoming the Real AI Moat</title><link>https://exa.ai/library/podcast/95wvskq53ll/episode/thnc07mhf19</link><description># The Company Brain Is Becoming the Real AI Moat
+
+- **Podcast:** [Contextually Aware](https://exa.ai/library/podcast/95wvskq53ll)
+- **Published:** 2026-12-02T02:32:04+00:00
+- **Duration:** 06:19.011
+- **Language:** en
+- **Episode:** 47
+- **Hosts:** Luis Calderon
+
+## Transcript
+
+**Luis Calderon · 00:</description><guid isPermaLink="false">https://exa.ai/library/podcast/95wvskq53ll/episode/thnc07mhf19</guid><category>GTM Engineering</category><pubDate>Wed, 02 Dec 2026 02:32:04 +0000</pubDate></item><item><title>n8n vs Make 2026: Pricing, Self-Hosting &amp; AI Agents</title><link>https://aitopup.io/blog/n8n-vs-make/</link><description>n8n vs Make 2026: Pricing, Self-Hosting &amp; AI Agents
+
+# n8n vs Make in 2026: Credits vs Executions, Self-Hosting &amp; Pricing
+
+Make.com charges per module step (starting ~$9-$12/mo for 10,000 credits), while n8n charges once per complete workflow run (€20/mo Cloud Starter for 2,500 executions, or $0 sel</description><guid isPermaLink="false">https://aitopup.io/blog/n8n-vs-make/</guid><category>Tool Stack</category><pubDate>Wed, 02 Dec 2026 06:49:31 +0000</pubDate></item><item><title>From Blender to the browser: Building Clay’s GTM Engineer page</title><link>https://www.clay.com/blog/behind-the-scenes-brand-team-gtme-page</link><description>From Blender to the browser: Building Clay’s GTM Engineer page - The GTM with Clay Blog
+
+### One of the fastest-adopted Clay products, now generally available
+
+Clay Workflows is now generally available. A workflow can now find its own records with search, enrich them with waterfalls, and send the re</description><guid isPermaLink="false">https://www.clay.com/blog/behind-the-scenes-brand-team-gtme-page</guid><category>Key Practitioners</category><pubDate>Wed, 02 Dec 2026 12:39:29 +0000</pubDate></item><item><title>A2A Protocol Explained: Agents Working Together | Aranv</title><link>https://www.aranv.com/a2a-protocol-guide/</link><description>A2A Protocol Explained: Agents Working Together | Aranv
+
+# A2A Protocol Explained: How AI Agents Work Together
+
+ Written by Jignesh Rudani, Project Manager 
+
+- Published Dec 2, 2026
+- 4 min read
+
+The A2A protocol is an open standard that lets AI agents from different vendors and frameworks hand work</description><guid isPermaLink="false">https://www.aranv.com/a2a-protocol-guide/</guid><category>General AI</category><pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate></item><item><title>One of the fastest-adopted Clay products, now generally available</title><link>https://www.clay.com/blog/workflows-generally-available</link><description>Clay Workflows is now generally available - The GTM with Clay Blog
+
+### One of the fastest-adopted Clay products, now generally available
+
+Clay Workflows is now generally available. A workflow can now find its own records with search, enrich them with waterfalls, and send the results to your CRM.
+
+#</description><guid isPermaLink="false">https://www.clay.com/blog/workflows-generally-available</guid><category>GTM Engineering</category><pubDate>Wed, 02 Dec 2026 16:34:03 +0000</pubDate></item><item><title>Agent Client Protocol Registry Adds Fresh Codex and Claude ACP Previews, Updates 13 Agents, and Refreshes Cursor and Kiro + Video - UNDERCODE NEWS</title><link>https://undercodenews.com/agent-client-protocol-registry-adds-fresh-codex-and-claude-acp-previews-updates-13-agents-and-refreshes-cursor-and-kiro-video/</link><description>Agent Client Protocol Registry Adds Fresh Codex and Claude ACP Previews, Updates 13 Agents, and Refreshes Cursor and Kiro + Video - UNDERCODE NEWS
+
+# Agent Client Protocol Registry Adds Fresh Codex and Claude ACP Previews, Updates 13 Agents, and Refreshes Cursor and Kiro + Video
+
+By Humanoid Deep An</description><guid isPermaLink="false">https://undercodenews.com/agent-client-protocol-registry-adds-fresh-codex-and-claude-acp-previews-updates-13-agents-and-refreshes-cursor-and-kiro-video/</guid><category>General AI</category><pubDate>Wed, 02 Dec 2026 17:17:37 +0000</pubDate></item><item><title>Director of GTM Data at Confidential | McCarthy Search</title><link>https://mccarthysearch.com/jobs/743f358250b241e78aee112d</link><description>Director of GTM Data at Confidential | McCarthy Search
+
+# Director of GTM Data
+
+L8
+
+confidential Brooklyn, NY yesterday
+
+Occupations
+
+Data Scientists Computer and Information Systems Managers General and Operations Managers
+
+Industries
+
+Software Publishers Executive Offices
+
+The client is seeking a</description><guid isPermaLink="false">https://mccarthysearch.com/jobs/743f358250b241e78aee112d</guid><category>Alpha Signals</category><pubDate>Wed, 02 Dec 2026 20:01:30 +0000</pubDate></item><item><title>Live build for GTM engineers: four signal-based outbound plays from scratch | Clay</title><link>https://community.clay.com/x/share-resources/msg_D5Y7KXKm37QW/live-build-for-gtm-engineers-four-signal-based-out</link><description>Live build for GTM engineers: four signal-based outbound plays from scratch | Clay
+
+# Live build for GTM engineers: four signal-based outbound plays from scratch
+
+Zvonimir B.
+
+· Dec 02, 2026 08:20 PM·
+
+Hey all, we’re running a live build for GTM engineers next Tuesday, Dec 8 at 5pm UTC. Onur Eken (c</description><guid isPermaLink="false">https://community.clay.com/x/share-resources/msg_D5Y7KXKm37QW/live-build-for-gtm-engineers-four-signal-based-out</guid><category>Alpha Signals</category><pubDate>Wed, 02 Dec 2026 20:20:20 +0000</pubDate></item><item><title>Octave Announces Acquisition Of Cerebre</title><link>https://coinsinsight.com/1111949409/Octave-Announces-Acquisition-Of-Cerebre</link><description>Octave Announces Acquisition Of Cerebre
+
+Thu, Dec 3, 2026 05:36(GMT)
+
+# Octave Announces Acquisition Of Cerebre
+
+(coinsinsight- GlobeNewsWire - Nasdaq) Octave's engineering record + Cerebre's live plant state: laying the context foundation for industrial AI
+
+HUNTSVILLE, Ala., Nov. 11, 2026 (GLOBE NE</description><guid isPermaLink="false">https://coinsinsight.com/1111949409/Octave-Announces-Acquisition-Of-Cerebre</guid><category>Tool Stack</category><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate></item><item><title>10 Best Vibe Coding Tools (2026): Pricing &amp; Guide</title><link>https://www.toolworthy.ai/blog/best-vibe-coding-tools</link><description>10 Best Vibe Coding Tools (2026): Pricing &amp; Guide
+
+# 10 Best Vibe Coding Tools (2026): App Builders, IDEs &amp; Pricing
+
+Compare the 10 best vibe coding tools in late 2026—Lovable, Bolt.new, Base44, Replit Agent, v0, Claude Code, Grok Build, Rork, Rosebud AI, and Dyad—by code ownership, export gates, an</description><guid isPermaLink="false">https://www.toolworthy.ai/blog/best-vibe-coding-tools</guid><category>Tool Stack</category><pubDate>Thu, 03 Dec 2026 00:20:00 +0000</pubDate></item><item><title>I Built a Live IMAP 993 Benchmark for 6 Transactional Email APIs (Here's What Actually Landed in Spam) - DEV Community</title><link>https://dev.to/opssd/i-built-a-live-imap-993-benchmark-for-6-transactional-email-apis-heres-what-actually-landed-in-193b</link><description>I Built a Live IMAP 993 Benchmark for 6 Transactional Email APIs (Here's What Actually Landed in Spam) - DEV Community
+Posted on Dec 3 • Originally published at emailbench.dev
+# I Built a Live IMAP 993 Benchmark for 6 Transactional Email APIs (Here's What Actually Landed in Spam)
+Every transactional</description><guid isPermaLink="false">https://dev.to/opssd/i-built-a-live-imap-993-benchmark-for-6-transactional-email-apis-heres-what-actually-landed-in-193b</guid><category>Tool Stack</category><pubDate>Thu, 03 Dec 2026 01:29:30 +0000</pubDate></item><item><title>Octave Transforms Hyderabad GCC into a Cutting-Edge Global Product Development Hub, ETGCC</title><link>https://gcc.economictimes.indiatimes.com/news/people-culture/octave-is-turning-its-hyderabad-gcc-into-a-global-product-development-hub/136406593</link><description>Octave Transforms Hyderabad GCC into a Cutting-Edge Global Product Development Hub, ETGCC
+
+# Octave is turning its Hyderabad GCC into a global product development hub
+
+ With agentic AI changing the dynamics of software development, Octave is placing domain expertise and customer problem-solving at t</description><guid isPermaLink="false">https://gcc.economictimes.indiatimes.com/news/people-culture/octave-is-turning-its-hyderabad-gcc-into-a-global-product-development-hub/136406593</guid><category>Tool Stack</category><pubDate>Thu, 03 Dec 2026 07:24:26 +0000</pubDate></item></channel></rss>
