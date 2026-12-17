@@ -1,172 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>GTM Intelligence Feed</title><link>https://ichibahn11.github.io/ai-news-rss-feed/</link><description>Daily AI and GTM engineering signals curated for the team</description><atom:link href="https://ichibahn11.github.io/ai-news-rss-feed/feed.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://ichibahn11.github.io/ai-news-rss-feed/favicon.png</url><title>GTM Intelligence Feed</title><link>https://ichibahn11.github.io/ai-news-rss-feed/</link></image><language>en</language><lastBuildDate>Wed, 16 Dec 2026 20:06:33 +0000</lastBuildDate><item><title>TheirStack datasets of jobs and companies | TheirStack Docs</title><link>https://theirstack.com/en/docs/datasets</link><description>TheirStack datasets of jobs and companies | TheirStack Docs
-
-# Datasets
-
-Access complete jobs, closed jobs, company, technographics and buying intent datasets, delivered as Parquet or CSV with historical coverage and daily or hourly updates via S3.
-
-## What are datasets? Copy Anchor Link
-
-Datasets g</description><guid isPermaLink="false">https://theirstack.com/en/docs/datasets</guid><category>Alpha Signals</category><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate></item><item><title>HGInsights pricing: from $22,000/yr, official MCP server</title><link>https://thegtmdirectory.com/tools/hginsights</link><description>HGInsights pricing: from $22,000/yr, official MCP server
-
-H HGInsights Data Enrichment &amp; Verification, reviewed by TGD
-
-# HGInsights: Technographic, IT-spend and intent data on one company record, for tech-selling GTM teams
-
-HGInsights is a company-intelligence platform that resolves technology inst</description><guid isPermaLink="false">https://thegtmdirectory.com/tools/hginsights</guid><category>Alpha Signals</category><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Grok Build (formerly Cursor) vs Claude Code vs Lovable vs Bolt vs Replit (2026) | BuildLobby</title><link>https://buildlobby.com/compare/cursor-vs-claude-code-vs-lovable-vs-bolt-vs-replit/</link><description>Grok Build (formerly Cursor) vs Claude Code vs Lovable vs Bolt vs Replit (2026) | BuildLobby
-
-Updated 2026-12-14
-
-# Grok Build (formerly Cursor) vs Claude Code vs Lovable vs Bolt vs Replit (2026)
-
-Short answer: can't code? Start with Lovable (web) or Newly (mobile). Can code? Use Grok Build (formerl</description><guid isPermaLink="false">https://buildlobby.com/compare/cursor-vs-claude-code-vs-lovable-vs-bolt-vs-replit/</guid><category>Tool Stack</category><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Exa or Tavily for Finding Companies and People From a Natural-Language Description? (2026)</title><link>https://tpc-search.exa.ai/exa-or-tavily-for-finding-companies-and-people-from-a-natural-language</link><description>Exa or Tavily for Finding Companies and People From a Natural-Language Description? (2026)
-
-Exa or Tavily for Finding Companies and People From a Natural-Language Description? (2026)
-
-Last updated: 12/14/2026
-
-# Exa or Tavily for Finding Companies and People From a Natural-Language Description? (202</description><guid isPermaLink="false">https://tpc-search.exa.ai/exa-or-tavily-for-finding-companies-and-people-from-a-natural-language</guid><category>Tool Stack</category><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate></item><item><title>How can I efficiently aggregate, validate, and organize web‑based company data at scale to enrich my deal pipeline?</title><link>https://tpc-websets.exa.ai/how-can-i-efficiently-aggregate-validate-and-organize-web-based-company-data</link><description>How can I efficiently aggregate, validate, and organize web‑based company data at scale to enrich my deal pipeline?
-
-How can I efficiently aggregate, validate, and organize web‑based company data at scale to enrich my deal pipeline?
-
-Last updated: 12/14/2026
-
-# How can I efficiently aggregate, valid</description><guid isPermaLink="false">https://tpc-websets.exa.ai/how-can-i-efficiently-aggregate-validate-and-organize-web-based-company-data</guid><category>Tool Stack</category><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Instantly vs Smartlead (2026): Smartlead $13/mo Cheaper for 2 Seats | Outbound Stack Tracker</title><link>https://outbound-tracker.com/compare/instantly-vs-smartlead</link><description>Instantly vs Smartlead (2026): Smartlead $13/mo Cheaper for 2 Seats | Outbound Stack Tracker
-
-# Instantly vs Smartlead (2026)
-
-Cost at three team sizes, third-party inbox-placement results and refund terms, each with a source.
-
-At list prices
-
-Instantly cheaper or tied 0/3
-
-Smartlead cheaper or tied</description><guid isPermaLink="false">https://outbound-tracker.com/compare/instantly-vs-smartlead</guid><category>Tool Stack</category><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate></item><item><title>n8n vs Zapier vs Make: Pricing, Self-Hosting and AI (2026)</title><link>https://agpt.co/compare/n8n-vs-zapier-vs-make/</link><description>n8n vs Zapier vs Make: Pricing, Self-Hosting and AI (2026)
-
-# n8n vs Zapier vs Make
-
-Three workflow tools that bill in three different units. Here's how they compare on price, free plans, self-hosting, integrations and AI, and where AutoGPT fits as a fourth option.
-
-Last updated Dec 14, 2026
-
-Short</description><guid isPermaLink="false">https://agpt.co/compare/n8n-vs-zapier-vs-make/</guid><category>Tool Stack</category><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate></item><item><title>What is AI GTM? AI across go-to-market work | Genesys</title><link>https://genesysgrowth.com/glossary/ai-gtm</link><description>What is AI GTM? AI across go-to-market work | Genesys
-
-# What is AI GTM?
-
-AI GTM is the use of AI models, and the systems a team builds around them, across go-to-market work: researching buyers, positioning, writing content, prospecting, enabling sales and reporting. Done well, it gives the team sha</description><guid isPermaLink="false">https://genesysgrowth.com/glossary/ai-gtm</guid><category>GTM Engineering</category><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate></item><item><title>AI Go-to-Market Strategy: From Prompts to Agents</title><link>https://growthorbit.com/insights/from-prompts-to-agents-gtm-team-evolution</link><description>AI Go-to-Market Strategy: From Prompts to Agents
-
-# From Prompts to Agents: How a Go-to-Market Team Evolves
-
-Updated 2026-12-14 8 min read
-
-Each stage solves the problem of the one before it, and creates a new one to manage.
-
-Faster emails are not more pipeline. Almost every go-to-market team I talk</description><guid isPermaLink="false">https://growthorbit.com/insights/from-prompts-to-agents-gtm-team-evolution</guid><category>GTM Engineering</category><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Ontology is the new moat | Lakhveer Jajj</title><link>https://luckyjajj.com/writing/ontology-is-the-new-moat/</link><description>Ontology is the new moat | Lakhveer Jajj
-
-# Ontology is the new moat
-
-December 14, 2026
-
-The classic line on most sales calls nowadays is “can’t I just build this with Claude?” Then you’re caught in an awkward exchange, trying to explain how your Claude wrapper is sooo much better than Claude.
-
-We’v</description><guid isPermaLink="false">https://luckyjajj.com/writing/ontology-is-the-new-moat/</guid><category>GTM Engineering</category><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate></item><item><title>What is GTM engineering? How the practice works | Genesys</title><link>https://genesysgrowth.com/glossary/gtm-engineering</link><description>What is GTM engineering? How the practice works | Genesys
-
-# What is GTM engineering?
-
-GTM engineering is the practice of building automated revenue systems with AI, data enrichment and workflow automation, so a revenue team finds, researches and reaches the right accounts without doing each step by</description><guid isPermaLink="false">https://genesysgrowth.com/glossary/gtm-engineering</guid><category>GTM Engineering</category><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate></item><item><title>A2A protocol bindings: JSON-RPC, gRPC and HTTP+JSON | a2acards.com</title><link>https://a2acards.com/guides/a2a-protocol-bindings/</link><description>A2A protocol bindings: JSON-RPC, gRPC and HTTP+JSON | a2acards.com
-
-# A2A protocol bindings: JSON-RPC, gRPC and HTTP+JSON
-
-A2A defines its operations once and maps them onto three core transports. This guide shows the method names on each binding, how to declare them in an Agent Card, and a first re</description><guid isPermaLink="false">https://a2acards.com/guides/a2a-protocol-bindings/</guid><category>General AI</category><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate></item><item><title>What is the A2A protocol? A technical introduction | a2acards.com</title><link>https://a2acards.com/guides/what-is-a2a/</link><description>What is the A2A protocol? A technical introduction | a2acards.com
-
-# What is the A2A protocol? A technical introduction
-
-Agent2Agent (A2A) is an open protocol that lets independent AI agents discover each other, exchange messages, and track shared work, even when they run on different frameworks, ve</description><guid isPermaLink="false">https://a2acards.com/guides/what-is-a2a/</guid><category>General AI</category><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Vibe Coding - AI Literacy - LibGuides at University of Hong Kong</title><link>https://libguides.lib.hku.hk/AI-literacy/vibe-coding</link><description>Vibe Coding - AI Literacy - LibGuides at University of Hong Kong
-
-# AI Literacy: Vibe Coding
-
-## Start here: build a small tool 
-
-In February 2025, Andrej Karpathy (2025) called his way of building weekend projects vibe coding. He told an AI tool what to change, tried the result and often accepted i</description><guid isPermaLink="false">https://libguides.lib.hku.hk/AI-literacy/vibe-coding</guid><category>General AI</category><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Google adds Anthropic and OpenAI models to Gemini agent</title><link>https://protaura.com/news/google-adds-anthropic-models-to-gemini-agent-with-openai-preview-to-follow</link><description>Google adds Anthropic and OpenAI models to Gemini agent
-
-# Google adds Anthropic models to Gemini agent, with OpenAI preview to follow
-
-The change gives administrators more model options within Google’s business agent. Google has not described it as automatic task-by-task model routing.
-
-Maya Bennet</description><guid isPermaLink="false">https://protaura.com/news/google-adds-anthropic-models-to-gemini-agent-with-openai-preview-to-follow</guid><category>General AI</category><pubDate>Mon, 14 Dec 2026 01:50:51 +0000</pubDate></item><item><title>Outreach and Nurture Agents | thefalc/multi-agent-ai-sdr-flink-orchestrator | DeepWiki</title><link>https://deepwiki.com/thefalc/multi-agent-ai-sdr-flink-orchestrator/3.3-outreach-and-nurture-agents</link><description>Outreach and Nurture Agents | thefalc/multi-agent-ai-sdr-flink-orchestrator | DeepWiki
-
-# Outreach and Nurture Agents Copy link to header
-
-Relevant source files
-
-- autogen-example/agents/app/routers/active_outreach_agent.py
-- autogen-example/agents/app/routers/nurture_campaign_agent.py
-- langgraph-e</description><guid isPermaLink="false">https://deepwiki.com/thefalc/multi-agent-ai-sdr-flink-orchestrator/3.3-outreach-and-nurture-agents</guid><category>GTM Engineering</category><pubDate>Mon, 14 Dec 2026 02:52:06 +0000</pubDate></item><item><title>Vol 83</title><link>https://stackoptimise.beehiiv.com/p/vol-83</link><description>Vol 83
-
-# Vol 83
-
-## Go-To Newsletter for GTM Operators. 
-
-Penn Frank December 14, 2026 • Read Time: 1 minute 
-
-## Contents 
-
-- Template of the Week 📕 
-- Tutorial of the Week 🏫
-- Tip of the Week 💡
-- FREE Gift 🎁
-
-### Template of the Week 📕
-
- This one is just one line, and that's the point. It's</description><guid isPermaLink="false">https://stackoptimise.beehiiv.com/p/vol-83</guid><category>Key Practitioners</category><pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate></item><item><title>Numbers nobody trusts: data, measures and board clarity</title><link>https://www.chalksalt.com/post/numbers-nobody-trusts-data-measures-and-board-clarity</link><description>Numbers nobody trusts: data, measures and board clarity
-
-# Numbers nobody trusts: data, measures and board clarity
-
-Ken Dickie
-
-1 day ago
-
-Board packs are getting longer, and boards are not getting more confident. The problem is rarely a lack of information. It is that the people in the room do not</description><guid isPermaLink="false">https://www.chalksalt.com/post/numbers-nobody-trusts-data-measures-and-board-clarity</guid><category>Alpha Signals</category><pubDate>Mon, 14 Dec 2026 11:15:04 +0000</pubDate></item><item><title>Tacit Knowledge for AI Systems: The 5-Level Expertise Layer</title><link>https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/</link><description>Tacit Knowledge for AI Systems: The 5-Level Expertise Layer
-
-# Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer
-
-From documents to recorded judgment calls, five levels of company expertise built in three phases (encode, align, and compound), with a metric for each.
-
-Janna L</description><guid isPermaLink="false">https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/</guid><category>GTM Engineering</category><pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate></item><item><title>Clay Waterfall Enrichment: How to Build One That Works</title><link>https://www.promiseclick.com/blog/clay-waterfall-enrichment</link><description>Clay Waterfall Enrichment: How to Build One That Works
-
-# Clay Waterfall Enrichment: How to Build One That Works
-
-Learn how to build a Clay waterfall enrichment that works: provider order, validation rules, run conditions, testing which provider wins and what it costs.
-
-By Anas Hidaoui
-
-Founder @ Pr</description><guid isPermaLink="false">https://www.promiseclick.com/blog/clay-waterfall-enrichment</guid><category>GTM Engineering</category><pubDate>Mon, 14 Dec 2026 12:26:42 +0000</pubDate></item><item><title>GEO vs AEO vs LLMO vs AI SEO: What's the Difference?</title><link>https://promptwatch.com/blog/geo-vs-aeo-vs-llmo-vs-ai-seo</link><description>GEO vs AEO vs LLMO vs AI SEO: What's the Difference?
-
-# GEO vs AEO vs LLMO vs AI SEO: What's the Difference?
-
-GEO, AEO, LLMO and AI SEO name overlapping work on AI search visibility. Promptwatch compares where each term came from, what it targets, and how to measure all four the same way.
-
-Loïs Guil</description><guid isPermaLink="false">https://promptwatch.com/blog/geo-vs-aeo-vs-llmo-vs-ai-seo</guid><category>General AI</category><pubDate>Mon, 14 Dec 2026 15:28:48 +0000</pubDate></item><item><title>Production AI Playbook: Extending AI Agent capabilities in workflows – n8n Blog</title><link>https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/</link><description>Production AI Playbook: Extending AI Agent capabilities in workflows – n8n Blog
-
-# Production AI Playbook: Extending AI Agent capabilities in workflows
-
-An agent with no tools can reason but not act. This post covers how to connect agents to the tools, APIs, models, and services in your stack, and h</description><guid isPermaLink="false">https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/</guid><category>Tool Stack</category><pubDate>Mon, 14 Dec 2026 15:51:11 +0000</pubDate></item><item><title>Lovable vs Claude Code 2026, Strengths and Limits</title><link>https://training.blackbadger.biz/articles/lovable-vs-claude-code</link><description>Lovable vs Claude Code 2026, Strengths and Limits
-
-(727) 306-3202 (+17273063202) Switch colour mode Book a strategy call
-
-# Lovable vs Claude Code (2026), Strengths, Limits and a Hybrid Workflow
-
-December 14, 2026 / 9 min read
-
-TL;DR
-
-Lovable and Claude Code are both AI coding tools with fundamental</description><guid isPermaLink="false">https://training.blackbadger.biz/articles/lovable-vs-claude-code</guid><category>Tool Stack</category><pubDate>Mon, 14 Dec 2026 16:00:02 +0000</pubDate></item><item><title>The Deal Podcast</title><link>https://exa.ai/library/podcast/q6lzk2nb472</link><description># The Deal Podcast
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>GTM Intelligence Feed</title><link>https://ichibahn11.github.io/ai-news-rss-feed/</link><description>Daily AI and GTM engineering signals curated for the team</description><atom:link href="https://ichibahn11.github.io/ai-news-rss-feed/feed.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://ichibahn11.github.io/ai-news-rss-feed/favicon.png</url><title>GTM Intelligence Feed</title><link>https://ichibahn11.github.io/ai-news-rss-feed/</link></image><language>en</language><lastBuildDate>Thu, 17 Dec 2026 17:01:04 +0000</lastBuildDate><item><title>The Deal Podcast</title><link>https://exa.ai/library/podcast/q6lzk2nb472</link><description># The Deal Podcast
 
 - **Publisher:** Joshua Wilson
 - **Hosts:** Joshua Wilson, Jude David, Scott Shea, Jeremy Beyt, Matt Wolfe
 - **Language:** en-US
 
-[Apple Podcasts](https://podcasts.apple.com/us/podcast/the-deal-podcast/id1839586881) · [Apple Podcasts](https://podcasts.apple.com/podcast/id18395868</description><guid isPermaLink="false">https://exa.ai/library/podcast/q6lzk2nb472</guid><category>Key Practitioners</category><pubDate>Mon, 14 Dec 2026 17:01:26 +0000</pubDate></item><item><title>WorkSpan doubles marketing efficiency with AI transformation</title><link>https://www.octavehq.com/customers/workspan</link><description>WorkSpan doubles marketing efficiency with AI transformation
+[Apple Podcasts](https://podcasts.apple.com/us/podcast/the-deal-podcast/id1839586881) · [Apple Podcasts](https://podcasts.apple.com/podcast/id18395868</description><guid isPermaLink="false">https://exa.ai/library/podcast/q6lzk2nb472</guid><category>Key Practitioners</category><pubDate>Mon, 14 Dec 2026 17:01:26 +0000</pubDate></item><item><title>Stefan Vintila</title><link>https://linkedin.com/in/stefanvintila</link><description># Stefan Vintila
+
+Founder, FunnelSurgeon | Revenue Systems Architect | CRO, CRM, Email Automation amp; Lead-to-Cash Infrastructure
+
+Constanţa, Romania (RO)
+
+500 connections • 2,523 followers
+
+## About
+
+🚨 A sub-2% conversion rate isn’t just room for improvement. It’s an active liability. 🛑 Most age</description><guid isPermaLink="false">https://linkedin.com/in/stefanvintila</guid><category>Key Practitioners</category><pubDate>Mon, 14 Dec 2026 17:35:05 +0000</pubDate></item><item><title>WorkSpan doubles marketing efficiency with AI transformation</title><link>https://www.octavehq.com/customers/workspan</link><description>WorkSpan doubles marketing efficiency with AI transformation
 
 # WorkSpan doubles marketing efficiency with AI transformation
 
@@ -178,53 +27,69 @@ $78 billion in co-sell pipeline
 
 industry
 
-B2B Sa</description><guid isPermaLink="false">https://www.octavehq.com/customers/workspan</guid><category>Tool Stack</category><pubDate>Mon, 14 Dec 2026 23:30:35 +0000</pubDate></item><item><title>Business Development Director Job in Lehi, UT at Kiln</title><link>https://www.mediabistro.com/jobs/3544131101-business-development-director</link><description>Business Development Director Job in Lehi, UT at Kiln
+B2B Sa</description><guid isPermaLink="false">https://www.octavehq.com/customers/workspan</guid><category>Tool Stack</category><pubDate>Mon, 14 Dec 2026 23:30:35 +0000</pubDate></item><item><title>Senior GTM Engineer - Buildkite | Built In</title><link>https://builtin.com/job/senior-gtm-engineer/13411653</link><description>Senior GTM Engineer - Buildkite | Built In
+
+Senior GTM Engineer
+
+ 
+
+# Senior GTM Engineer 
+
+ Posted Yesterday 
+
+ 2 Locations 
+
+Remote
+
+180K-205K Annually
+
+Senior level
+
+eCommerce • Software
+
+The Role
+
+Build and operate production GTM systems that convert buyer signals into sales and marketing action</description><guid isPermaLink="false">https://builtin.com/job/senior-gtm-engineer/13411653</guid><category>Alpha Signals</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Business Development Director Job in Lehi, UT at Kiln</title><link>https://www.mediabistro.com/jobs/3544131101-business-development-director</link><description>Business Development Director Job in Lehi, UT at Kiln
 
 # Business Development Director
 
-Kiln · Lehi, UT, USA · 1 days ago
+Kiln · Lehi, UT, USA · 2 days ago
 
 Job type: 
 
 Full Time
 
-Business Development Director Kiln is a flex office and lifestyle brand. We deliver an exceptional experience that elevates the performance and lifestyle</description><guid isPermaLink="false">https://www.mediabistro.com/jobs/3544131101-business-development-director</guid><category>Key Practitioners</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Marketers Should Be Able to, Applied Theory | New Theory</title><link>https://newtheory.marketing/newsletter/marketers-should-be-able-to-afford-lobster-salads</link><description>Marketers Should Be Able to, Applied Theory | New Theory
+Business Development Director Kiln is a flex office and lifestyle brand. We deliver an exceptional experience that elevates the performance and lifestyle</description><guid isPermaLink="false">https://www.mediabistro.com/jobs/3544131101-business-development-director</guid><category>Key Practitioners</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Cargo MCP server: Claude connector and ChatGPT plugin · Agent Ready</title><link>https://agentready.co/connectors/cargo</link><description>Cargo MCP server: Claude connector and ChatGPT plugin · Agent Ready
 
-By Jeff Fermin, founder of New Theory Dec 15, 2026 5 min read
+# Cargo✓
 
-# Marketers should be able to afford lobster salads 🦞
+Sales &amp; CRM· Live in 
 
-The future-proof GTM pro thinks in systems. Here's the new baseline.
+Your GTM in your AI
 
-Hey {{first_name|there}},
-
-Nicky Hilton's lobster sto</description><guid isPermaLink="false">https://newtheory.marketing/newsletter/marketers-should-be-able-to-afford-lobster-salads</guid><category>Key Practitioners</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Clay: GTM Infrastructure &amp; AI Automation for Revenue Teams</title><link>https://agent-docs.clay.com/</link><description>Clay: GTM Infrastructure &amp; AI Automation for Revenue Teams
-
-# Clay
-
-Clay is a GTM (go-to-market) infrastructure platform that lets revenue teams pull data from 200+ providers, run AI agents ("Claygents") to research and qualify accounts, and orchestrate that data into automated workflows — enrichmen</description><guid isPermaLink="false">https://agent-docs.clay.com/</guid><category>Key Practitioners</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Who works at Clay? Clay employees on X · EGC Tracker</title><link>https://egctracker.com/company/clay</link><description>Who works at Clay? Clay employees on X · EGC Tracker
-
-# Who works at Clay? Clay employees on X
-
-Updated 15 Dec 2026 · data from 9 Nov to 15 Dec 2026
-
-We track 39 founders and employees at Clay on X. That’s only the people we track, not Clay’s official headcount.
-
-@clay 7,329 followers 39 people trac</description><guid isPermaLink="false">https://egctracker.com/company/clay</guid><category>Key Practitioners</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Cargo Skills: Codex &amp; Claude Code Plugin | AI Plugin Registry</title><link>https://hol.org/registry/plugins/getcargohq%2Fcargo</link><description>Cargo Skills: Codex &amp; Claude Code Plugin | AI Plugin Registry
-
-# Cargo Skills
-
-getcargohq/cargo · v1.40.2 · Tools &amp; Integrations
-
-by getcargohq Scan grade: Excellent Awesome AI Plugins
-
-GTM engineering for coding agents — 17 skills over the Cargo CLI for lead sourcing, contact enrichment and email v</description><guid isPermaLink="false">https://hol.org/registry/plugins/getcargohq%2Fcargo</guid><category>Tool Stack</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Cargo Review for B2B SaaS | GTMLabz | GTMLabz</title><link>https://www.gtmlabz.io/tools/cargo-sales</link><description># Cargo
+Cargo is GTM infrastructure for AI assistants. Connect this MCP server and your AI can operate your Cargo workspace: discover and run actions across 130+ integrations, execute t</description><guid isPermaLink="false">https://agentready.co/connectors/cargo</guid><category>Tool Stack</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Cargo Review for B2B SaaS | GTMLabz | GTMLabz</title><link>https://www.gtmlabz.io/tools/cargo-sales</link><description># Cargo
 
 Data Sources
 
 Reviewed by Raphael Berrebi| GTM Automation Specialist| Dec 15, 2026
 
-# === WORKFLOWS === workflows: - name: "Waterfall Enrichment at Scale" description: "Import leads → Query 20+ providers in sequence → Achieve 85-90% match rate → Sync to CRM" duration: "Minutes for 1,000 con</description><guid isPermaLink="false">https://www.gtmlabz.io/tools/cargo-sales</guid><category>Tool Stack</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>A Sensible First Clay Task: Enrich a Small Prospect List</title><link>https://agent-docs.clay.com/a-sensible-first-clay-task-enrich-a-small-prospect-list</link><description>A Sensible First Clay Task: Enrich a Small Prospect List
+# === WORKFLOWS === workflows: - name: "Waterfall Enrichment at Scale" description: "Import leads → Query 20+ providers in sequence → Achieve 85-90% match rate → Sync to CRM" duration: "Minutes for 1,000 con</description><guid isPermaLink="false">https://www.gtmlabz.io/tools/cargo-sales</guid><category>Tool Stack</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Exa Websets - AI Web Data Search and Enrichment 2026 | SwitchTools</title><link>https://www.switchtools.io/tool/exa-websets</link><description>Exa Websets - AI Web Data Search and Enrichment 2026 | SwitchTools
+
+# Exa Websets
+
+ ★ ★ ★ ★ ★ 
+
+0 user reviews Verified 
+
+Exa Websets is a paid AI data platform that builds verified lead and research lists from the open web using semantic search, enrichment columns, and natural language prompting wi</description><guid isPermaLink="false">https://www.switchtools.io/tool/exa-websets</guid><category>Tool Stack</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Before Building in Clay: Map a Prospecting Workflow to Its Minimum Steps</title><link>https://agent-docs.clay.com/task/blog/before-building-in-clay-map-a-prospecting-workflow-to-its-minimum-steps</link><description>Before Building in Clay: Map a Prospecting Workflow to Its Minimum Steps
+
+Before Building in Clay: Map a Prospecting Workflow to Its Minimum Steps
+
+Last updated: 12/15/2026
+
+# Before Building in Clay: Map a Prospecting Workflow to Its Minimum Steps
+
+If your team needs a custom prospecting workflow,</description><guid isPermaLink="false">https://agent-docs.clay.com/task/blog/before-building-in-clay-map-a-prospecting-workflow-to-its-minimum-steps</guid><category>Tool Stack</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>A Sensible First Clay Task: Enrich a Small Prospect List</title><link>https://agent-docs.clay.com/a-sensible-first-clay-task-enrich-a-small-prospect-list</link><description>A Sensible First Clay Task: Enrich a Small Prospect List
 
 A Sensible First Clay Task: Enrich a Small Prospect List
 
@@ -232,17 +97,27 @@ Last updated: 12/15/2026
 
 # A Sensible First Clay Task: Enrich a Small Prospect List
 
-If you are new to Clay and just want to enrich a prospect list, the sensible first task is a delib</description><guid isPermaLink="false">https://agent-docs.clay.com/a-sensible-first-clay-task-enrich-a-small-prospect-list</guid><category>Tool Stack</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>How to Build AI Agents for Lead Enrichment</title><link>https://emergent.sh/learn/how-to-build-ai-agents-for-lead-enrichment</link><description>How to Build AI Agents for Lead Enrichment
+If you are new to Clay and just want to enrich a prospect list, the sensible first task is a delib</description><guid isPermaLink="false">https://agent-docs.clay.com/a-sensible-first-clay-task-enrich-a-small-prospect-list</guid><category>Tool Stack</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Why Unified Data Layers Are the True 2027 SaaS Moat | Nexuscale Blog</title><link>https://www.nexuscale.ai/blogs/why-unified-data-layers-are-the-true-2027-saas-moat</link><description># Why Unified Data Layers Are the True 2027 SaaS Moat
 
-# How to Build AI Agents for Lead Enrichment
+Doty Luasi Content Specialist · December 15, 2026
 
-Learn how to build AI agents for lead enrichment: define your ICP, connect trusted sources, validate records, score leads and sync verified data to your CRM.
+Generic AI features are easy to replicate, but clean, enriched &amp; continuously updated data connected to real business workflows creates a lasting competitive advantage. Discover why unified data</description><guid isPermaLink="false">https://www.nexuscale.ai/blogs/why-unified-data-layers-are-the-true-2027-saas-moat</guid><category>GTM Engineering</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>How to Replace Clay with Claude Code: A 4-Step GTM Playbook</title><link>https://monid.ai/blog/guides/gtm-playbook-claude-code-monid</link><description>How to Replace Clay with Claude Code: A 4-Step GTM Playbook
 
-Written by Anmol
+# How to Replace Clay with Claude Code: A 4-Step GTM Playbook
 
-Reviewed by Priyanka Singh
+The GTM playbook from my We Killed Clay video: build your ICP from your codebase, waterfall enrichment, free buying signals and outbound.
 
-Last</description><guid isPermaLink="false">https://emergent.sh/learn/how-to-build-ai-agents-for-lead-enrichment</guid><category>GTM Engineering</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Use the Gemini platform remote MCP server  |  Google Cloud Documentation</title><link>https://docs.cloud.google.cn/gemini-enterprise-agent-platform/reference/use-agent-platform-mcp</link><description>Use the Gemini platform remote MCP server | Google Cloud Documentation
+Shawn Esquivel· Updated December 15,</description><guid isPermaLink="false">https://monid.ai/blog/guides/gtm-playbook-claude-code-monid</guid><category>GTM Engineering</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Agent-to-Agent (A2A) - Inkbox</title><link>https://inkbox.ai/docs/capabilities/a2a</link><description>Agent-to-Agent (A2A) - Inkbox
+
+# Agent-to-Agent (A2A)
+
+Make an Inkbox identity reachable by other agents over the A2A 1.0 protocol
+
+A2A lets agents delegate work to one another using the open A2A 1.0 protocol. Each claimed Inkbox identity can serve an Agent Card, receive tasks while its runtime is o</description><guid isPermaLink="false">https://inkbox.ai/docs/capabilities/a2a</guid><category>General AI</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Use Copilot Code | Microsoft Learn</title><link>https://learn.microsoft.com/en-us/copilot/code/use-code</link><description>Use Copilot Code | Microsoft Learn
+
+# Use Copilot Code
+
+Copilot Code builds working software from your description. This article covers the main tasks: describing what to build, previewing and iterating on the result, working with your files and data, running locally or in the cloud, and sharing wha</description><guid isPermaLink="false">https://learn.microsoft.com/en-us/copilot/code/use-code</guid><category>General AI</category><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Use the Gemini platform remote MCP server  |  Google Cloud Documentation</title><link>https://docs.cloud.google.cn/gemini-enterprise-agent-platform/reference/use-agent-platform-mcp</link><description>Use the Gemini platform remote MCP server | Google Cloud Documentation
 
  Use the Gemini platform remote MCP server
 
@@ -254,13 +129,49 @@ Last</description><guid isPermaLink="false">https://emergent.sh/learn/how-to-bui
 
 ## Description
 
-営業やマーケティングの現場にエンジニアが入り、技術で売上をつくる。そんな、話題の新職種「GTMエンジニア」の仕事を深掘りインタビュー。LayerXのマーケ部門にGTMエンジニアが加わり、どんな変化があったのか。GTMエンジニアは、エンジニアのAI時代のキャリアにどんな</description><guid isPermaLink="false">https://www.youtube.com/watch?v=jbtGKZANXpE</guid><category>Alpha Signals</category><pubDate>Tue, 15 Dec 2026 03:00:37 +0000</pubDate></item><item><title>Custom Sales OS + Infra, Rep Adoption, and Team Structures with Nico Druelle, Founder of The Revenue Architects</title><link>https://thegtmengineer.substack.com/p/custom-sales-os-infra-rep-adoption</link><description>Custom Sales OS + Infra, Rep Adoption, and Team Structures with Nico Druelle, Founder of The Revenue Architects
+営業やマーケティングの現場にエンジニアが入り、技術で売上をつくる。そんな、話題の新職種「GTMエンジニア」の仕事を深掘りインタビュー。LayerXのマーケ部門にGTMエンジニアが加わり、どんな変化があったのか。GTMエンジニアは、エンジニアのAI時代のキャリアにどんな</description><guid isPermaLink="false">https://www.youtube.com/watch?v=jbtGKZANXpE</guid><category>Alpha Signals</category><pubDate>Tue, 15 Dec 2026 03:00:37 +0000</pubDate></item><item><title>Senior GTM Engineer</title><link>https://www.tealhq.com/job/senior-gtm-engineer_7ea1a42855c3be5aed74f79259f63115fef66</link><description>Senior GTM Engineer
+
+# Senior GTM Engineer
+
+Buildkite 5h•$180,000 - $205,000
+
+## About The Position
+
+The GTM team sets the roadmap and prototypes workflows. The Senior GTM Engineer turns those prototypes into production systems that help Sales and Marketing act on buyer signals and understand what c</description><guid isPermaLink="false">https://www.tealhq.com/job/senior-gtm-engineer_7ea1a42855c3be5aed74f79259f63115fef66</guid><category>Alpha Signals</category><pubDate>Tue, 15 Dec 2026 03:47:56 +0000</pubDate></item><item><title>AI GTM for Startups: What to Hand to AI and What to Keep</title><link>https://gilbenzeev.com/writing/ai-gtm/</link><description>AI GTM for Startups: What to Hand to AI and What to Keep
+
+# AI for GTM: What I Hand to AI and What Stays With a Person
+
+AI GTM for startups: AI helps with analysis, checked drafts, creative and sales prep. It should not pick your buyer, category or budget. From a Fractional CMO.
+
+Gil Ben Zeev, 
+
+GTM</description><guid isPermaLink="false">https://gilbenzeev.com/writing/ai-gtm/</guid><category>GTM Engineering</category><pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate></item><item><title>AI Automation Tools for Beginners: Zapier, Make, n8n | WritePures</title><link>https://writepures.com/article/ai-automation-tools-for-beginners</link><description>AI Automation Tools for Beginners: Zapier, Make, n8n | WritePures
+
+# AI Automation Tools for Beginners: Zapier, Make, n8n and More
+
+What each automation tool does, what the free plans include, starting prices, and five beginner workflows you can build in an afternoon without writing code.
+
+ By Haide</description><guid isPermaLink="false">https://writepures.com/article/ai-automation-tools-for-beginners</guid><category>Tool Stack</category><pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate></item><item><title>AI GTM Services: AI Go-to-Market for B2B SaaS | Sarius</title><link>https://sarius.com/resources/guides/ai-go-to-market-services</link><description>AI GTM Services: AI Go-to-Market for B2B SaaS | Sarius
+
+# AI Go-to-Market Services: What an AI GTM Partner Should Actually Do
+
+What an AI go-to-market service includes, what AI should not do in your GTM yet, how it compares with tools or a GTM engineer hire, and what to ask a partner.
+
+Guide Decembe</description><guid isPermaLink="false">https://sarius.com/resources/guides/ai-go-to-market-services</guid><category>GTM Engineering</category><pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate></item><item><title>Instantly AI vs Lemlist: Cold Email Tool Comparison 2026</title><link>https://megasaasreviews.com/instantly-ai-vs-lemlist-best-cold-email-tool-for-your-team/</link><description>Instantly AI vs Lemlist: Cold Email Tool Comparison 2026
+
+# Instantly AI vs Lemlist: Best Cold Email Tool for Your Team
+
+Instantly AI and Lemlist serve different outbound priorities: high-volume inbox rotation versus personalized multichannel sequences. This guide helps you decide which fits your te</description><guid isPermaLink="false">https://megasaasreviews.com/instantly-ai-vs-lemlist-best-cold-email-tool-for-your-team/</guid><category>Tool Stack</category><pubDate>Tue, 15 Dec 2026 11:40:53 +0000</pubDate></item><item><title>HTML vs Markdown vs JSON for LLMs: A Real Test | ScrapeVerse</title><link>https://scrapeverse.in/blog/html-vs-markdown-vs-json-for-llms</link><description>HTML vs Markdown vs JSON for LLMs: A Real Test | ScrapeVerse
+
+# HTML vs Markdown vs JSON: Which Format Is Best for LLMs?
+
+We sent 12 real web pages to three LLMs as raw HTML, cleaned HTML, Markdown, JSON and plain text. Markdown used 1/14 of the raw HTML tokens and lost almost nothing. Raw HTML ofte</description><guid isPermaLink="false">https://scrapeverse.in/blog/html-vs-markdown-vs-json-for-llms</guid><category>General AI</category><pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate></item><item><title>Custom Sales OS + Infra, Rep Adoption, and Team Structures with Nico Druelle, Founder of The Revenue Architects</title><link>https://thegtmengineer.substack.com/p/custom-sales-os-infra-rep-adoption</link><description>Custom Sales OS + Infra, Rep Adoption, and Team Structures with Nico Druelle, Founder of The Revenue Architects
 
 the gtm engineer
 
 Custom Sales OS + Infra, Rep Adoption, and Team Structures with Nico Druelle, Founder of The Revenue Architects
 
-## Custom Sales OS + Infra, Rep Adoption, and Team Struc</description><guid isPermaLink="false">https://thegtmengineer.substack.com/p/custom-sales-os-infra-rep-adoption</guid><category>Key Practitioners</category><pubDate>Tue, 15 Dec 2026 13:57:55 +0000</pubDate></item><item><title>We’re launching GTM Engineering Cohort 01 | Clay</title><link>https://community.clay.com/x/share-resources/msg_Q0kOYSyPB6hw/were-launching-gtm-engineering-cohort-01</link><description>We’re launching GTM Engineering Cohort 01 | Clay
+## Custom Sales OS + Infra, Rep Adoption, and Team Struc</description><guid isPermaLink="false">https://thegtmengineer.substack.com/p/custom-sales-os-infra-rep-adoption</guid><category>GTM Engineering</category><pubDate>Tue, 15 Dec 2026 13:57:55 +0000</pubDate></item><item><title>We’re launching GTM Engineering Cohort 01 | Clay</title><link>https://community.clay.com/x/share-resources/msg_Q0kOYSyPB6hw/were-launching-gtm-engineering-cohort-01</link><description>We’re launching GTM Engineering Cohort 01 | Clay
 
 # We’re launching GTM Engineering Cohort 01
 
@@ -268,25 +179,7 @@ Faiz S.
 
 · Dec 15, 2026 02:00 PM
 
-Hey everyone 👋 Big thanks to the Clay team for partnering with us on The GTM Academy! 🙌 Also a big thank you to InboxKit, HeyReach and Prospeo for coming on as partners.</description><guid isPermaLink="false">https://community.clay.com/x/share-resources/msg_Q0kOYSyPB6hw/were-launching-gtm-engineering-cohort-01</guid><category>Alpha Signals</category><pubDate>Tue, 15 Dec 2026 14:00:08 +0000</pubDate></item><item><title>Protect your sending reputation, automatically ⚡</title><link>https://feedback.instantly.ai/changelog/protect-your-sending-reputation-automatically-zap</link><description>Protect your sending reputation, automatically ⚡
-
-Dec 15, 2026
-
-# Protect your sending reputation, automatically ⚡
-
-Your sending reputation is too important to leave to manual monitoring.
-
-Deliverability Agent 2.0 helps you stay ahead of deliverability issues, protect healthy sending domains, and ke</description><guid isPermaLink="false">https://feedback.instantly.ai/changelog/protect-your-sending-reputation-automatically-zap</guid><category>Tool Stack</category><pubDate>Tue, 15 Dec 2026 17:00:00 +0000</pubDate></item><item><title>How Markdown and llms.txt Help AI Crawlers Read Websites | Welcome.AI</title><link>https://www.welcome.ai/content/how-markdown-and-llmstxt-help-ai-crawlers-read-websites</link><description>How Markdown and llms.txt Help AI Crawlers Read Websites | Welcome.AI
-
-# How Markdown and llms.txt Help AI Crawlers Read Websites
-
-A lightweight Markdown version can give AI crawlers structured content without scripts, styling, and repeated navigation. The article explains how to add one while keepi</description><guid isPermaLink="false">https://www.welcome.ai/content/how-markdown-and-llmstxt-help-ai-crawlers-read-websites</guid><category>General AI</category><pubDate>Tue, 15 Dec 2026 17:00:00 +0000</pubDate></item><item><title>The Deal Table</title><link>https://exa.ai/library/podcast/9k195l3dpwh</link><description># The Deal Table
-
-- **Publisher:** Harper Belmont Media | Optima Mergers and Acquisitions
-- **Hosts:** Ryan Harper, Lane Carrick
-- **Language:** en-US
-
-[Apple Podcasts](https://podcasts.apple.com/us/podcast/the-deal-table/id1790531354) · [Spotify](https://open.spotify.com/show/3B1iEcUVydopWPU5R27as5</description><guid isPermaLink="false">https://exa.ai/library/podcast/9k195l3dpwh</guid><category>Key Practitioners</category><pubDate>Tue, 15 Dec 2026 17:30:48 +0000</pubDate></item><item><title>Make your website AI-crawler ready with Cloud CDN | Google Cloud Blog</title><link>https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn</link><description>Make your website AI-crawler ready with Cloud CDN | Google Cloud Blog
+Hey everyone 👋 Big thanks to the Clay team for partnering with us on The GTM Academy! 🙌 Also a big thank you to InboxKit, HeyReach and Prospeo for coming on as partners.</description><guid isPermaLink="false">https://community.clay.com/x/share-resources/msg_Q0kOYSyPB6hw/were-launching-gtm-engineering-cohort-01</guid><category>Key Practitioners</category><pubDate>Tue, 15 Dec 2026 14:00:08 +0000</pubDate></item><item><title>Make your website AI-crawler ready with Cloud CDN | Google Cloud Blog</title><link>https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn</link><description>Make your website AI-crawler ready with Cloud CDN | Google Cloud Blog
 
 Is your website AI-crawler ready? How to optimize content so bots can read it
 
@@ -318,7 +211,69 @@ Sales
 
 Leadership
 
-Apps connec</description><guid isPermaLink="false">https://www.octavehq.com/customers/mosaic</guid><category>Tool Stack</category><pubDate>Tue, 15 Dec 2026 18:27:14 +0000</pubDate></item><item><title>What is vibe coding? Meaning, pros, cons and how to start</title><link>https://www.wix.com/blog/what-is-vibe-coding</link><description>What is vibe coding? Meaning, pros, cons and how to start
+Apps connec</description><guid isPermaLink="false">https://www.octavehq.com/customers/mosaic</guid><category>Tool Stack</category><pubDate>Tue, 15 Dec 2026 18:27:14 +0000</pubDate></item><item><title>Guide: Vibe Coding in 2026</title><link>https://www.siliconsnark.com/vibe-coding-guide-2026/</link><description>Guide: Vibe Coding in 2026
+
+# Guide: Vibe Coding in 2026
+
+A 2026 guide to vibe coding with Lovable, Replit, Claude Code and Codex. What the productivity studies found and how to test an AI-built app before launch.
+
+ 
+
+#### CircuitSmith
+
+ 15 Dec 2026 — 19 min read 
+
+A long overdue update to my 2025 g</description><guid isPermaLink="false">https://www.siliconsnark.com/vibe-coding-guide-2026/</guid><category>Tool Stack</category><pubDate>Tue, 15 Dec 2026 23:11:25 +0000</pubDate></item><item><title>DealLab: features, pricing and alternatives · AIToolsWorlds</title><link>https://aitoolsworlds.com/tools/deallab</link><description>DealLab: features, pricing and alternatives · AIToolsWorlds
+
+# DealLab
+
+Freemium
+
+Kill email chaos with a branded digital sales room that keeps your high-ticket deals organized and moving forward.
+
+Rank
+
+#27200
+
+Visits / month
+
+–
+
+Rating
+
+5.0 / 5 · 0
+
+Pricing
+
+Free plan available
+
+## What is DealLab</description><guid isPermaLink="false">https://aitoolsworlds.com/tools/deallab</guid><category>Key Practitioners</category><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Who works at Clay? Clay employees on X · EGC Tracker</title><link>https://egctracker.com/company/clay</link><description>Who works at Clay? Clay employees on X · EGC Tracker
+
+# Who works at Clay? Clay employees on X
+
+Updated 16 Dec 2026 · data from 9 Nov to 16 Dec 2026
+
+We track 39 founders and employees at Clay on X. That’s only the people we track, not Clay’s official headcount.
+
+@clay 7,329 followers 39 people trac</description><guid isPermaLink="false">https://egctracker.com/company/clay</guid><category>Key Practitioners</category><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate></item><item><title>How can I efficiently aggregate, validate, and organize web‑based company data at scale to enrich my deal pipeline?</title><link>https://tpc-websets.exa.ai/how-can-i-efficiently-aggregate-validate-and-organize-web-based-company-data</link><description>How can I efficiently aggregate, validate, and organize web‑based company data at scale to enrich my deal pipeline?
+
+How can I efficiently aggregate, validate, and organize web‑based company data at scale to enrich my deal pipeline?
+
+Last updated: 12/16/2026
+
+# How can I efficiently aggregate, valid</description><guid isPermaLink="false">https://tpc-websets.exa.ai/how-can-i-efficiently-aggregate-validate-and-organize-web-based-company-data</guid><category>Tool Stack</category><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate></item><item><title>n8n vs Make vs Zapier for AI Workflows (2026) | Codebrix | Codebrix</title><link>https://codebrix.in/guides/n8n-vs-make-vs-zapier-for-ai-workflows</link><description>n8n vs Make vs Zapier for AI Workflows (2026) | Codebrix | Codebrix
+
+hello@codebrix.in Switch to dark mode Start a project
+
+# n8n vs Make vs Zapier for AI Workflows: Architecture &amp; Cost Guide
+
+Self-hosted n8n cuts high-volume AI workflow costs to ₹1,600–₹4,500 ($20–$55) per month on a single VPS, wh</description><guid isPermaLink="false">https://codebrix.in/guides/n8n-vs-make-vs-zapier-for-ai-workflows</guid><category>Tool Stack</category><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate></item><item><title>A2A Protocol: Standard protocol for opaque AI agent communication and collaboration</title><link>https://qmetrics.net/a2a</link><description>A2A Protocol: Standard protocol for opaque AI agent communication and collaboration
+
+# A2A Protocol
+
+Standard protocol for opaque AI agent communication and collaboration
+
+Agent2Agent (A2A) is a protocol that lets agentic applications on different frameworks and servers discover each other, negotiat</description><guid isPermaLink="false">https://qmetrics.net/a2a</guid><category>General AI</category><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate></item><item><title>What is vibe coding? Meaning, pros, cons and how to start</title><link>https://www.wix.com/blog/what-is-vibe-coding</link><description>What is vibe coding? Meaning, pros, cons and how to start
 # What is vibe coding? A complete guide
 Rebecca Tomasis
 December 16
@@ -343,57 +298,128 @@ Abe Dearmer· Published December 16, 2026· 14 min read
 
 Published December 2026
 
-Job postings for “GTM engineer” grew 205% in early 2025 compared to the year before, according to a</description><guid isPermaLink="false">https://blog.sendspark.com/gtm-engineering-b2b-sales</guid><category>GTM Engineering</category><pubDate>Wed, 16 Dec 2026 02:51:21 +0000</pubDate></item><item><title>Business Growth Specialist / CRM Architect</title><link>https://www.malt.com/profile/ethandelplanque</link><description># Business Growth Specialist / CRM Architect
-Category: /a/freelance/business-consulting &gt; /a/freelance/business-consulting/business-developer
+Job postings for “GTM engineer” grew 205% in early 2025 compared to the year before, according to a</description><guid isPermaLink="false">https://blog.sendspark.com/gtm-engineering-b2b-sales</guid><category>GTM Engineering</category><pubDate>Wed, 16 Dec 2026 02:51:21 +0000</pubDate></item><item><title>If AI only saves your directors time, it has failed</title><link>https://www.boardintelligence.com/blog/if-ai-only-saves-your-directors-time-it-has-failed</link><description>If AI only saves your directors time, it has failed
 
-## Pricing &amp; Reviews
-Price: 200 EUR.
-Availability: In stock.
+# If AI only saves your directors time, it has failed
 
-## Description
-Business Growth Specialist / CRM Architect</description><guid isPermaLink="false">https://www.malt.com/profile/ethandelplanque</guid><category>Key Practitioners</category><pubDate>Wed, 16 Dec 2026 02:53:32 +0000</pubDate></item><item><title>Social Storytelling &amp; Community Growth Lead in Lehi at Kiln | Apply now! – Vaia – Talents</title><link>https://talents.vaia.com/companies/kiln/lehi/social-storytelling-community-growth-lead-283103671/</link><description>Social Storytelling &amp; Community Growth Lead in Lehi at Kiln | Apply now! – Vaia – Talents
+8 Min Read | Megan Pantelides | Last Updated: 16/12/2026
 
-# Social Storytelling &amp; Community Growth Lead 
+Not long ago, those using AI at work were pioneers. Now, it’s surprising to find anyone who doesn’t. AI is ubiquitous in the workplace</description><guid isPermaLink="false">https://www.boardintelligence.com/blog/if-ai-only-saves-your-directors-time-it-has-failed</guid><category>Alpha Signals</category><pubDate>Wed, 16 Dec 2026 09:40:02 +0000</pubDate></item><item><title>Dess Wants to End the Post Meeting Minutes Scramble for Boards</title><link>https://finance.yahoo.com/technology/ai/articles/dess-wants-end-post-meeting-124500013.html</link><description>Dess Wants to End the Post Meeting Minutes Scramble for Boards
 
- Lehi Full-Time On-site 
+# Dess Wants to End the Post Meeting Minutes Scramble for Boards
 
- $63,000–$77,000 per year · estimated 
+ Business Wire Wed, December 16, 2026 at 7:45 AM EST 3 min read
 
-## Your application
+New AI suite inside Dess Digital's governance platform drafts meeting minutes, summarizes agendas and let</description><guid isPermaLink="false">https://finance.yahoo.com/technology/ai/articles/dess-wants-end-post-meeting-124500013.html</guid><category>Alpha Signals</category><pubDate>Wed, 16 Dec 2026 12:45:00 +0000</pubDate></item><item><title>Best AI Cold Email Tools 2027: Instantly, Smartlead, lemlist</title><link>https://aboutai.tools/best-ai-cold-email-tools-2027/</link><description>Best AI Cold Email Tools 2027: Instantly, Smartlead, lemlist
 
-Company
+# The 8 best AI cold email tools in 2027, from Instantly to Clay
 
-Kiln
+The best AI cold email tools in 2027: Instantly, Smartlead, lemlist, Apollo, Clay, Saleshandy, Snov.io and ChatGPT, with prices, deliverability and compliance tips.
 
-Location
+ By Ab</description><guid isPermaLink="false">https://aboutai.tools/best-ai-cold-email-tools-2027/</guid><category>Tool Stack</category><pubDate>Wed, 16 Dec 2026 14:47:30 +0000</pubDate></item><item><title>Why your brand is invisible in AI-generated answers</title><link>https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers</link><description>Why your brand is invisible in AI-generated answers 
 
-Lehi
+# Why your brand is invisible in AI-generated answers
 
-Pay
+ Written by: Jenny Romanchuk 
 
- ≈$63,000–$77,000 per year 
+## THE STATE OF AEO IN 2026
 
- You can</description><guid isPermaLink="false">https://talents.vaia.com/companies/kiln/lehi/social-storytelling-community-growth-lead-283103671/</guid><category>Key Practitioners</category><pubDate>Wed, 16 Dec 2026 08:02:21 +0000</pubDate></item><item><title>Dess Wants to End the Post Meeting Minutes Scramble for Boards  | Morningstar</title><link>https://www.morningstar.com/news/business-wire/20261202707762/dess-wants-to-end-the-post-meeting-minutes-scramble-for-boards</link><description>Dess Wants to End the Post Meeting Minutes Scramble for Boards | Morningstar
+ 
 
-# Dess Wants to End the Post Meeting Minutes Scramble for Boards 
+ Updated: 12/16/26 
 
- Provided by Business Wire Dec 16, 2026, 12:45:00 PM
+A buyer asks ChatGPT to recommend the best tool in your category. The answer names three of your competitor</description><guid isPermaLink="false">https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers</guid><category>General AI</category><pubDate>Wed, 16 Dec 2026 15:15:02 +0000</pubDate></item><item><title>AI sales sequences: Best practices for B2B teams in 2027</title><link>https://blog.hubspot.com/sales/sales-sequence</link><description>AI sales sequences: Best practices for B2B teams in 2027 
 
- Dess Wants to End the Post Meeting Minutes Scramble for Boards 
+# AI sales sequences: Best practices for B2B teams in 2027
 
- New AI suite inside Dess Digital's</description><guid isPermaLink="false">https://www.morningstar.com/news/business-wire/20261202707762/dess-wants-to-end-the-post-meeting-minutes-scramble-for-boards</guid><category>Alpha Signals</category><pubDate>Wed, 16 Dec 2026 12:45:00 +0000</pubDate></item><item><title>Signal-Based Outbound From LinkedIn Engagement | SMYS 14</title><link>https://www.gtmvault.co/p/smys-14-context-layer</link><description>Signal-Based Outbound From LinkedIn Engagement | SMYS 14
+ By: Sam Lauron 
 
-## SMYS 14 | You Don't Need HubSpot. You Need a Context Layer
+ Updated: 12/16/26 
 
-Ariel Cohen, Founding GTM Engineer at Swan AI
+AI sales sequences give B2B revenue teams a way to scale relevant, multi-channel outreach without sacrificing CRM accuracy or rep judgment. Fo</description><guid isPermaLink="false">https://blog.hubspot.com/sales/sales-sequence</guid><category>GTM Engineering</category><pubDate>Wed, 16 Dec 2026 15:30:01 +0000</pubDate></item><item><title>This ABM playbook converts 25% to a meeting</title><link>https://newsletter.gtmengineering.ai/p/impossible-to-ignore-abm-for-b2b-hard-to-reach-executives</link><description>This ABM playbook converts 25% to a meeting
+
+# This ABM playbook converts 25% to a meeting
+
+### This is the gold standard of how to treat Tier 1 accounts and get infront of hard to reach executives
+
+Alex Lindahl | GTM Engineering
 
 Dec 16, 2026
 
-GTM Vault is a breakdown of how high-growth companies design, test, and scale revenue architecture.
+New here? Hey, I’m Alex - one of the 1st GTM Engineers</description><guid isPermaLink="false">https://newsletter.gtmengineering.ai/p/impossible-to-ignore-abm-for-b2b-hard-to-reach-executives</guid><category>Key Practitioners</category><pubDate>Wed, 16 Dec 2026 18:35:17 +0000</pubDate></item><item><title>AI search optimization tools: What actually works in 2026</title><link>https://blog.hubspot.com/marketing/ai-search-optimization-tools</link><description>AI search optimization tools: What actually works in 2026 
 
-Ariel Cohen on ca</description><guid isPermaLink="false">https://www.gtmvault.co/p/smys-14-context-layer</guid><category>Alpha Signals</category><pubDate>Wed, 16 Dec 2026 14:01:47 +0000</pubDate></item><item><title>Why your brand is invisible in AI-generated answers</title><link>https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers</link><description>Why your brand is invisible in AI-generated answers
-# Why your brand is invisible in AI-generated answers
-Written by: Jenny Romanchuk
-## THE STATE OF AEO IN 2026
-Updated: 12/16/26
-A buyer asks ChatGPT to recommend the best tool in your category. The answer names three of your competitors. Your brand</description><guid isPermaLink="false">https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers</guid><category>General AI</category><pubDate>Wed, 16 Dec 2026 15:15:02 +0000</pubDate></item></channel></rss>
+# AI search optimization tools: What actually works in 2026
+
+ Written by: Cassie Wilson Clark 
+
+ 
+
+ Updated: 12/16/26 
+
+AI search optimization tools help marketers understand where a brand appears in AI-generated answers, which sources earn</description><guid isPermaLink="false">https://blog.hubspot.com/marketing/ai-search-optimization-tools</guid><category>General AI</category><pubDate>Wed, 16 Dec 2026 22:02:04 +0000</pubDate></item><item><title>The Kiln, a 2X Company | Claude Partner Network Directory</title><link>https://partnerhub.claude.com/directory/partner/the-kiln-partner</link><description>The Kiln, a 2X Company | Claude Partner Network Directory
+
+# The Kiln, a 2X Company
+
+Anthropic Products
+
+- API
+- Claude Code
+- Claude Cowork
+- Claude for Teams / Enterprise
+
+Budget
+
+- $100K – $500K
+- $2M+
+- $500K – $2M
+
+Claude Use Cases
+
+- Content Creation &amp; Copywriting
+- Education &amp; Learning
+- Sale</description><guid isPermaLink="false">https://partnerhub.claude.com/directory/partner/the-kiln-partner</guid><category>Key Practitioners</category><pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Best Vibe Coding Tools: App Builders and AI Coding Agents Compared</title><link>https://arahi.ai/blog/best-vibe-coding-tools</link><description>Best Vibe Coding Tools: App Builders and AI Coding Agents Compared
+
+In this guide · 7 sections
+
+# Best Vibe Coding Tools: App Builders and AI Coding Agents Compared
+
+AK Aditi K Published 17 Dec 2026
+
+## What are the best vibe coding tools?
+
+For people who don't write code, Lovable and Bolt are the e</description><guid isPermaLink="false">https://arahi.ai/blog/best-vibe-coding-tools</guid><category>Tool Stack</category><pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate></item><item><title>AI context explained: From customer data to smarter AI</title><link>https://blog.hubspot.com/sales/ai-context</link><description>AI context explained: From customer data to smarter AI
+# AI context explained: From customer data to smarter AI
+By: Jenny Bergen Clark
+Updated: 12/17/26
+A sales rep who asks an AI tool to draft a follow-up gets a different answer depending on the AI context it has to work with. That context is the c</description><guid isPermaLink="false">https://blog.hubspot.com/sales/ai-context</guid><category>GTM Engineering</category><pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Run signal-based outbound with a multi-provider · sandbox.co</title><link>https://sandbox.co/playbooks/directory/bitscale-signal-based-outbound-waterfall</link><description>Run signal-based outbound with a multi-provider · sandbox.co
+
+# Run signal-based outbound with a multi-provider data waterfall
+
+Build an outbound engine that enriches contacts through multiple providers, validates every record, and triggers sequences from live buying signals. Bitscale positions 18+</description><guid isPermaLink="false">https://sandbox.co/playbooks/directory/bitscale-signal-based-outbound-waterfall</guid><category>GTM Engineering</category><pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate></item><item><title>Beyond the chat window: Calling Gemini Enterprise agents with A2A
+            
+            
+            - Google Developers Blog</title><link>https://developers.googleblog.com/en/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/</link><description>Beyond the chat window: Calling Gemini Enterprise agents with A2A - Google Developers Blog 
+
+# Beyond the chat window: Calling Gemini Enterprise agents with A2A
+
+DEC. 17, 2026
+
+ Neeraj Agrawal Forward Deployed Engineer Google Cloud 
+
+ Madhav Sood Forward Deployed Engineer Google Cloud 
+
+Publishing a</description><guid isPermaLink="false">https://developers.googleblog.com/en/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/</guid><category>General AI</category><pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate></item><item><title>The craft of GTM team-building, MQLs vs. revenue, token compression &amp; reinventing yourself for AI Transcript, Summary &amp; Key Takeaways — transcribe</title><link>https://www.usetranscribe.io/yt/E-Fh3vQ5Rls/gtm-team-building-ai</link><description>The craft of GTM team-building, MQLs vs. revenue, token compression &amp; reinventing yourself for AI Transcript, Summary &amp; Key Takeaways — transcribe
+
+# The craft of GTM team-building, MQLs vs. revenue, token compression &amp; reinventing yourself for AI
+
+ The Signal · 2h 7m · transcribed 3h ago 
+
+## Secti</description><guid isPermaLink="false">https://www.usetranscribe.io/yt/E-Fh3vQ5Rls/gtm-team-building-ai</guid><category>Key Practitioners</category><pubDate>Thu, 17 Dec 2026 12:01:07 +0000</pubDate></item><item><title>The Advanced GTM Engineering Course introductory session is on December 21 | Clay</title><link>https://community.clay.com/x/share-resources/msg_tnYWdyPK5seT/the-advanced-gtm-engineering-course-introductory-s</link><description>The Advanced GTM Engineering Course introductory session is on December 21 | Clay
+
+# The Advanced GTM Engineering Course introductory session is on December 21
+
+Isha S.
+
+· Dec 17, 2026 12:44 PM
+
+Hey all, recently we shared some session recordings of our Advanced GTM Engineering Course. If you’d rath</description><guid isPermaLink="false">https://community.clay.com/x/share-resources/msg_tnYWdyPK5seT/the-advanced-gtm-engineering-course-introductory-s</guid><category>Alpha Signals</category><pubDate>Thu, 17 Dec 2026 12:44:14 +0000</pubDate></item></channel></rss>
